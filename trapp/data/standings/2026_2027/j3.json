@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-11-28T03:30:23.474700+00:00",
+  "fetchedAt": "2026-11-28T20:31:05.186520+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -79,13 +79,13 @@
       "team": "奈良クラブ",
       "rank": 5,
       "points": 35,
-      "played": 19,
+      "played": 20,
       "won": 11,
       "drawn": 2,
-      "lost": 6,
+      "lost": 7,
       "goals_for": 35,
-      "goals_against": 27,
-      "goal_diff": 8
+      "goals_against": 28,
+      "goal_diff": 7
     },
     {
       "season": "2026_2027",
@@ -318,16 +318,16 @@
       "team_id": "kochi",
       "team": "高知ユナイテッドSC",
       "rank": 20,
-      "points": 13,
-      "played": 19,
-      "won": 3,
+      "points": 16,
+      "played": 20,
+      "won": 4,
       "drawn": 4,
       "lost": 12,
-      "goals_for": 14,
+      "goals_for": 15,
       "goals_against": 40,
-      "goal_diff": -26
+      "goal_diff": -25
     }
   ],
-  "sourceUpdatedAt": "2026/11/25",
+  "sourceUpdatedAt": "2026/11/28",
   "sourceUrl": "https://www.jleague.jp/j3/standings/?year=2026-27"
 }

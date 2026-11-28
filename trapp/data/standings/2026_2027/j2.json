@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j2",
-  "fetchedAt": "2026-11-28T03:30:23.474700+00:00",
+  "fetchedAt": "2026-11-28T20:31:05.186520+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -27,9 +27,25 @@
       "season": "2026_2027",
       "league": "j2",
       "competition_id": "j2",
+      "team_id": "omiya",
+      "team": "RB大宮アルディージャ",
+      "rank": 2,
+      "points": 36,
+      "played": 20,
+      "won": 10,
+      "drawn": 6,
+      "lost": 4,
+      "goals_for": 36,
+      "goals_against": 25,
+      "goal_diff": 11
+    },
+    {
+      "season": "2026_2027",
+      "league": "j2",
+      "competition_id": "j2",
       "team_id": "toyama",
       "team": "カターレ富山",
-      "rank": 2,
+      "rank": 3,
       "points": 35,
       "played": 19,
       "won": 10,
@@ -45,7 +61,7 @@
       "competition_id": "j2",
       "team_id": "sendai",
       "team": "ベガルタ仙台",
-      "rank": 3,
+      "rank": 4,
       "points": 34,
       "played": 19,
       "won": 10,
@@ -61,7 +77,7 @@
       "competition_id": "j2",
       "team_id": "yokohamafc",
       "team": "横浜FC",
-      "rank": 4,
+      "rank": 5,
       "points": 34,
       "played": 19,
       "won": 10,
@@ -70,22 +86,6 @@
       "goals_for": 34,
       "goals_against": 22,
       "goal_diff": 12
-    },
-    {
-      "season": "2026_2027",
-      "league": "j2",
-      "competition_id": "j2",
-      "team_id": "omiya",
-      "team": "RB大宮アルディージャ",
-      "rank": 5,
-      "points": 33,
-      "played": 19,
-      "won": 9,
-      "drawn": 6,
-      "lost": 4,
-      "goals_for": 33,
-      "goals_against": 23,
-      "goal_diff": 10
     },
     {
       "season": "2026_2027",
@@ -287,13 +287,13 @@
       "team": "FC今治",
       "rank": 18,
       "points": 18,
-      "played": 19,
+      "played": 20,
       "won": 5,
       "drawn": 3,
-      "lost": 11,
-      "goals_for": 19,
-      "goals_against": 35,
-      "goal_diff": -16
+      "lost": 12,
+      "goals_for": 21,
+      "goals_against": 38,
+      "goal_diff": -17
     },
     {
       "season": "2026_2027",
@@ -328,6 +328,6 @@
       "goal_diff": -26
     }
   ],
-  "sourceUpdatedAt": "2026/11/25",
+  "sourceUpdatedAt": "2026/11/28",
   "sourceUrl": "https://www.jleague.jp/j2/standings/?year=2026-27"
 }

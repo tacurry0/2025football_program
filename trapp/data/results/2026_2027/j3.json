@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-11-28T03:30:23.474700+00:00",
+  "fetchedAt": "2026-11-28T20:31:05.186520+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -2676,9 +2676,9 @@
       "section": 20,
       "home": "高知ユナイテッドSC",
       "away": "奈良クラブ",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j3/2026/112810"
     },
     {
