@@ -1,5 +1,5 @@
 {
-  "through": "2026-11-29",
+  "through": "2026-11-30",
   "data": [
     {
       "date": "2008/03/08",
@@ -9685,6 +9685,19 @@
       "pk_away_score": "",
       "source_url": "https://www.jleague.jp/match/j3/2026/112518",
       "match_id": "2026112518"
+    },
+    {
+      "date": "2026-11-29",
+      "home": "ロアッソ熊本",
+      "away": "FC大阪",
+      "home_score": 1,
+      "away_score": 3,
+      "status": "finished",
+      "competition": "明治安田J3リーグ",
+      "pk_home_score": "",
+      "pk_away_score": "",
+      "source_url": "https://www.jleague.jp/match/j3/2026/112914",
+      "match_id": "2026112914"
     }
   ]
 }

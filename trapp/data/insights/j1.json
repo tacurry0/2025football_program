@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j1",
-  "fetchedAt": "2026-11-29T02:36:19.260342+00:00",
+  "fetchedAt": "2026-11-29T20:51:20.146677+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -2284,9 +2284,9 @@
       "section": 17,
       "home": "水戸ホーリーホック",
       "away": "V・ファーレン長崎",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/112902"
     },
     {
@@ -2298,9 +2298,9 @@
       "section": 17,
       "home": "横浜F・マリノス",
       "away": "FC東京",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/112903"
     },
     {
@@ -2312,9 +2312,9 @@
       "section": 17,
       "home": "名古屋グランパス",
       "away": "アビスパ福岡",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/112904"
     },
     {
@@ -2326,9 +2326,9 @@
       "section": 17,
       "home": "FC町田ゼルビア",
       "away": "東京ヴェルディ",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 4,
+      "away_score": 1,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/112927"
     },
     {
@@ -2340,9 +2340,9 @@
       "section": 17,
       "home": "川崎フロンターレ",
       "away": "ガンバ大阪",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/112928"
     }
   ],

@@ -592,5 +592,32 @@
     "competition_id": "j3",
     "pk_home_score": "",
     "pk_away_score": ""
+  },
+  {
+    "match_id": "2026112914",
+    "url": "https://www.jleague.jp/match/j3/2026/112914",
+    "season": "2027",
+    "competition": "明治安田J3リーグ",
+    "section": "第20節",
+    "date": "2026-11-29",
+    "kickoff": "13:03",
+    "stadium": "えがお健康スタジアム",
+    "attendance": 4014,
+    "weather": "晴れ",
+    "home_team": "ロアッソ熊本",
+    "away_team": "FC大阪",
+    "home_score": 1,
+    "away_score": 3,
+    "target_team": "ロアッソ熊本",
+    "target_side": "home",
+    "opponent": "FC大阪",
+    "target_score": 1,
+    "opponent_score": 3,
+    "result": "loss",
+    "points": 0,
+    "season_id": "2026_2027",
+    "competition_id": "j3",
+    "pk_home_score": "",
+    "pk_away_score": ""
   }
 ]

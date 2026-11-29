@@ -232,5 +232,14 @@
     "time": "80'",
     "minute": 80,
     "is_own_goal": true
+  },
+  {
+    "match_id": "2026112914",
+    "season": 2027,
+    "player_key": "三品 直哉",
+    "player_name": "三品 直哉",
+    "time": "17'",
+    "minute": 17,
+    "is_own_goal": false
   }
 ]
