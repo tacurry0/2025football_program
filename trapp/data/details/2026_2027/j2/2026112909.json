@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j2",
-  "fetchedAt": "2026-12-01T03:05:36.281061+00:00",
+  "fetchedAt": "2026-12-02T11:16:15.865665+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -14,7 +14,7 @@
       "competition_id": "j2",
       "competition": "明治安田J2リーグ",
       "date": "2026-11-29",
-      "time": "14:03",
+      "time": "14:00",
       "round": "第20節",
       "home": "アルビレックス新潟",
       "away": "ヴァンフォーレ甲府",
@@ -28,7 +28,7 @@
       "humidity": 58,
       "source_url": "https://www.jleague.jp/match/j2/2026/112909",
       "j_official_url": "https://www.jleague.jp/match/j2/2026/112909",
-      "detail_fetched_at": "2026-12-01T03:05:36.281061+00:00",
+      "detail_fetched_at": "2026-12-02T11:16:15.865665+00:00",
       "home_starting_members": [
         {
           "name": "バウマン",
