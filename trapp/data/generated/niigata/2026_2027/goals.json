@@ -313,5 +313,14 @@
     "time": "81'",
     "minute": 81,
     "is_own_goal": false
+  },
+  {
+    "match_id": "2026120508",
+    "season": 2027,
+    "player_key": "シマブク カズヨシ",
+    "player_name": "シマブク カズヨシ",
+    "time": "30'",
+    "minute": 30,
+    "is_own_goal": false
   }
 ]

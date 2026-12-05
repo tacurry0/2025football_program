@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j1",
-  "fetchedAt": "2026-12-05T03:01:49.468829+00:00",
+  "fetchedAt": "2026-12-05T20:50:51.994774+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -2368,9 +2368,9 @@
       "section": 18,
       "home": "ジェフユナイテッド千葉",
       "away": "鹿島アントラーズ",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 2,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/120502"
     },
     {
@@ -2382,9 +2382,9 @@
       "section": 18,
       "home": "浦和レッズ",
       "away": "名古屋グランパス",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/120503"
     },
     {
@@ -2396,9 +2396,9 @@
       "section": 18,
       "home": "東京ヴェルディ",
       "away": "京都サンガF.C.",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/120504"
     },
     {
@@ -2410,9 +2410,9 @@
       "section": 18,
       "home": "セレッソ大阪",
       "away": "水戸ホーリーホック",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/120505"
     },
     {
@@ -2424,9 +2424,9 @@
       "section": 18,
       "home": "V・ファーレン長崎",
       "away": "清水エスパルス",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 2,
+      "away_score": 2,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/120506"
     },
     {

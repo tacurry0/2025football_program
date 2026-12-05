@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "season": "2026_2027",
-  "revision": "4c1902f62b4b6d00",
-  "checkedAt": "2026-12-05T03:01:49.468829+00:00",
+  "revision": "e271da64d5cbd9d6",
+  "checkedAt": "2026-12-05T20:50:51.994774+00:00",
   "files": {
     "generated/kumamoto/2026_2027/appearances.json": "fdd3f57bdd240e4fe04f557f80f9576233de4515f41f39a6d6724824b9a0b5bf",
     "generated/kumamoto/2026_2027/cards.json": "bbccd3c8ec912f3c1753163b2649a786f4b1d4db6afd4c971639a3508e11d4e6",
@@ -11,25 +11,25 @@
     "generated/kumamoto/2026_2027/player_analysis.json": "68fa5201dd0aea47e1858043bbd4572aa34337025d9a87ddebdf25f1d1b08dc1",
     "generated/kumamoto/2026_2027/players.json": "dc1f0edbb69818e232fb53a7f5dfc77edb88151f4d1dc3e788cd67464fa113f7",
     "generated/kumamoto/all_years_player_analysis.json": "5664fbc6ca75e9a9770a7a312f1217536e575e185d3bcede9d59024cb90c93c8",
-    "generated/niigata/2026_2027/appearances.json": "04a496aefcd35a2071a4bcab44fa3f78a3928b8d3cd052e49856dc6a08cfdd13",
-    "generated/niigata/2026_2027/cards.json": "4d16944ceddf7bcd5b53f45b7b5d9f4540773c1d1130583317baefc9600e63ee",
-    "generated/niigata/2026_2027/goals.json": "35ed213ca0ecf79b0605e5cd84bd18c7bb0ab332dcdeaa4210481d292a1163a7",
-    "generated/niigata/2026_2027/matches.json": "7ec82a441cf32c1a4d4a88be745d342cee660c57a95f7a86648609257434ba93",
-    "generated/niigata/2026_2027/player_analysis.json": "6585e5b6a2eeb255a8ca585fbebb176c1090e4d04e263ee875b391c08b1d9a11",
-    "generated/niigata/2026_2027/players.json": "f71fdf7ffd1a9d965db47b136e1830cf488359e15089e69304a053d63ab38dc6",
-    "generated/niigata/all_years_player_analysis.json": "a88c5922ac2417e83c36562ddd9ab69b67b77e2cc905358131be0bbc16aa28f6",
-    "history/kumamoto/2026_2027.json": "84f8c8df32faced8221605749bdfd515bf07bb9207309fbf2406e564eab7fcbc",
-    "history/niigata/2026_2027.json": "a780f1f5467ca47568faa28fe1feea46a764a748a4ad10fa8045ba03f8bd3791"
+    "generated/niigata/2026_2027/appearances.json": "aee1203ac885ed283cc50dda4863eb2ccdbe5469e062aea41c84319740ac4c35",
+    "generated/niigata/2026_2027/cards.json": "2dc0c88255fe7f9fa377e50ea5f50effe821b73db19318c108f56a90ae5a6232",
+    "generated/niigata/2026_2027/goals.json": "0e84db5d8314d7ec0c99bd1e1299104633e7dc02cc1cb960c463378752968e3a",
+    "generated/niigata/2026_2027/matches.json": "710cd195f85d17a5f7c8f916389dcd74288a9934843426de4b085cff47dbb257",
+    "generated/niigata/2026_2027/player_analysis.json": "e5b99e68eaeb7b54caed491b8b64eb31a0d14f808d0cf299ba98f5942ee1417b",
+    "generated/niigata/2026_2027/players.json": "25dac49468bb43b1923fe80ad103435cb12662f434878a466ad8c06adb113151",
+    "generated/niigata/all_years_player_analysis.json": "7e32ee3a6e75b8eda62f2e11384c0a35f5de5641f25715e546f7b61ecdf4a087",
+    "history/kumamoto/2026_2027.json": "324a9dd086febf79c0ccc8dae4155c6220c8472a75aa022bc73f99b5cd72fd51",
+    "history/niigata/2026_2027.json": "10846f4ccfd9745efb87dc4c84fe3617dd05971519e47bb9675b7e825e6da0b5"
   },
   "clubs": {
     "niigata": {
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-05",
-      "last_match_date": "2026-11-29",
-      "matches": 23,
-      "players": 32,
+      "through": "2026-12-06",
+      "last_match_date": "2026-12-05",
+      "matches": 24,
+      "players": 33,
       "scope": "J2/J3・ルヴァンカップ・天皇杯の終了済み公式記録（練習試合・県予選を除く）",
       "sources": [
         "https://www.jleague.jp/match/j2/2026/080810",
@@ -54,14 +54,15 @@
         "https://www.jleague.jp/match/j2/2026/111403",
         "https://www.jleague.jp/match/j2/2026/112111",
         "https://www.jleague.jp/match/j2/2026/112508",
-        "https://www.jleague.jp/match/j2/2026/112909"
+        "https://www.jleague.jp/match/j2/2026/112909",
+        "https://www.jleague.jp/match/j2/2026/120508"
       ]
     },
     "kumamoto": {
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-05",
+      "through": "2026-12-06",
       "last_match_date": "2026-11-29",
       "matches": 23,
       "players": 32,

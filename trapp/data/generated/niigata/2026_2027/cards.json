@@ -169,5 +169,14 @@
     "type": "警告",
     "time": "60'",
     "minute": 60
+  },
+  {
+    "match_id": "2026120508",
+    "season": 2027,
+    "player_key": "佐藤 海宏",
+    "player_name": "佐藤 海宏",
+    "type": "警告",
+    "time": "84'",
+    "minute": 84
   }
 ]
