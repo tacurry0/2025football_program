@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j2",
-  "fetchedAt": "2026-12-06T02:41:45.398671+00:00",
+  "fetchedAt": "2026-12-06T20:53:26.036112+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -2900,9 +2900,9 @@
       "section": 21,
       "home": "モンテディオ山形",
       "away": "いわきFC",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 3,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j2/2026/120605"
     },
     {
@@ -2914,9 +2914,9 @@
       "section": 21,
       "home": "ベガルタ仙台",
       "away": "湘南ベルマーレ",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 1,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j2/2026/120606"
     },
     {
@@ -2928,9 +2928,9 @@
       "section": 21,
       "home": "カターレ富山",
       "away": "RB大宮アルディージャ",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 3,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j2/2026/120607"
     },
     {

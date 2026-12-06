@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-06T02:41:45.398671+00:00",
+  "fetchedAt": "2026-12-06T20:53:26.036112+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -30,13 +30,13 @@
       "team_id": "fosaka",
       "team": "FC大阪",
       "rank": 2,
-      "points": 39,
-      "played": 20,
+      "points": 40,
+      "played": 21,
       "won": 11,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 3,
-      "goals_for": 35,
-      "goals_against": 18,
+      "goals_for": 37,
+      "goals_against": 20,
       "goal_diff": 17
     },
     {
@@ -47,13 +47,13 @@
       "team": "鹿児島ユナイテッドFC",
       "rank": 3,
       "points": 38,
-      "played": 20,
+      "played": 21,
       "won": 11,
       "drawn": 5,
-      "lost": 4,
+      "lost": 5,
       "goals_for": 35,
-      "goals_against": 24,
-      "goal_diff": 11
+      "goals_against": 25,
+      "goal_diff": 10
     },
     {
       "season": "2026_2027",
@@ -94,14 +94,30 @@
       "team_id": "nara",
       "team": "奈良クラブ",
       "rank": 6,
-      "points": 35,
-      "played": 20,
+      "points": 36,
+      "played": 21,
       "won": 11,
-      "drawn": 2,
+      "drawn": 3,
+      "lost": 7,
+      "goals_for": 37,
+      "goals_against": 30,
+      "goal_diff": 7
+    },
+    {
+      "season": "2026_2027",
+      "league": "j3",
+      "competition_id": "j3",
+      "team_id": "kanazawa",
+      "team": "ツエーゲン金沢",
+      "rank": 7,
+      "points": 32,
+      "played": 21,
+      "won": 9,
+      "drawn": 5,
       "lost": 7,
       "goals_for": 35,
-      "goals_against": 28,
-      "goal_diff": 7
+      "goals_against": 25,
+      "goal_diff": 10
     },
     {
       "season": "2026_2027",
@@ -109,15 +125,15 @@
       "competition_id": "j3",
       "team_id": "nagano",
       "team": "AC長野パルセイロ",
-      "rank": 7,
+      "rank": 8,
       "points": 32,
-      "played": 20,
+      "played": 21,
       "won": 10,
       "drawn": 2,
-      "lost": 8,
+      "lost": 9,
       "goals_for": 28,
-      "goals_against": 24,
-      "goal_diff": 4
+      "goals_against": 26,
+      "goal_diff": 2
     },
     {
       "season": "2026_2027",
@@ -125,7 +141,7 @@
       "competition_id": "j3",
       "team_id": "ryukyu",
       "team": "FC琉球",
-      "rank": 8,
+      "rank": 9,
       "points": 30,
       "played": 20,
       "won": 9,
@@ -141,7 +157,7 @@
       "competition_id": "j3",
       "team_id": "tochigi",
       "team": "栃木SC",
-      "rank": 9,
+      "rank": 10,
       "points": 30,
       "played": 21,
       "won": 8,
@@ -150,22 +166,6 @@
       "goals_for": 20,
       "goals_against": 19,
       "goal_diff": 1
-    },
-    {
-      "season": "2026_2027",
-      "league": "j3",
-      "competition_id": "j3",
-      "team_id": "kanazawa",
-      "team": "ツエーゲン金沢",
-      "rank": 10,
-      "points": 29,
-      "played": 20,
-      "won": 8,
-      "drawn": 5,
-      "lost": 7,
-      "goals_for": 33,
-      "goals_against": 25,
-      "goal_diff": 8
     },
     {
       "season": "2026_2027",
@@ -270,14 +270,14 @@
       "team_id": "tottori",
       "team": "ガイナーレ鳥取",
       "rank": 17,
-      "points": 19,
-      "played": 20,
-      "won": 5,
+      "points": 22,
+      "played": 21,
+      "won": 6,
       "drawn": 4,
       "lost": 11,
-      "goals_for": 19,
+      "goals_for": 20,
       "goals_against": 34,
-      "goal_diff": -15
+      "goal_diff": -14
     },
     {
       "season": "2026_2027",
@@ -328,6 +328,6 @@
       "goal_diff": -26
     }
   ],
-  "sourceUpdatedAt": "2026/12/5",
+  "sourceUpdatedAt": "2026/12/6",
   "sourceUrl": "https://www.jleague.jp/j3/standings/?year=2026-27"
 }
