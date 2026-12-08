@@ -10,7 +10,7 @@
     "name_only_supplemented_at": "2026-06-18T08:52:56.633Z",
     "name_only_supplement_source": "scripts/fetch-missing-player-profiles-by-name.mjs",
     "club_official_source": "https://roasso-k.com/clubteam/players",
-    "club_official_synced_at": "2026-11-21T00:51:15+00:00",
+    "club_official_synced_at": "2026-12-08T06:29:54+00:00",
     "club_official_players": 34
   },
   "アンデルソン": {
@@ -37934,5 +37934,37 @@
     },
     "image_source_url": "https://roasso-k.com/img/players/3916_big.jpg",
     "fetched_at": "2026-11-21T00:50:11+00:00"
+  },
+  "保竹 駿斗": {
+    "source": "club_official",
+    "source_confidence": "high",
+    "club": "kumamoto",
+    "app_player_name": "保竹 駿斗",
+    "name": "保竹 駿斗",
+    "official_name": "保竹 駿斗",
+    "position": "MF",
+    "number": "42",
+    "birth_date": "2004/06/15",
+    "birthplace": "山梨県",
+    "height_cm": 168,
+    "weight_kg": 64,
+    "final_team": "熊本",
+    "affiliated_teams": [
+      "アミーゴス三つ峠~ヴァンフォーレ甲府U-12~静岡学園中学校~静岡学園高校~産業能率大学",
+      "ロアッソ熊本"
+    ],
+    "club_profile_fields": {
+      "生年月日": "2004年06月15日",
+      "身長": "168cm",
+      "体重": "64kg",
+      "出身地": "山梨県",
+      "": "",
+      "経歴": "アミーゴス三つ峠~ヴァンフォーレ甲府U-12~静岡学園中学校~静岡学園高校~産業能率大学"
+    },
+    "links": {
+      "club_official": "https://roasso-k.com/clubteam/players/3920"
+    },
+    "image_source_url": "https://roasso-k.com/img/players/3920_big.jpg",
+    "fetched_at": "2026-12-08T06:29:40+00:00"
   }
 }

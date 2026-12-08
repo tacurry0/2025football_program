@@ -337,6 +337,38 @@ window.TrappOfficialPlayers = {
       "source_url": "https://roasso-k.com/img/players/2258_big.jpg",
       "width": 510
     },
+    "保竹駿斗": {
+      "height": 600,
+      "name": "保竹 駿斗",
+      "native_alpha": false,
+      "official_name": "保竹 駿斗",
+      "photo": "./data/assets/official_players/kumamoto/16db960cad67ff6058eeafe9.webp",
+      "profile": {
+        "affiliated_teams": [
+          "アミーゴス三つ峠~ヴァンフォーレ甲府U-12~静岡学園中学校~静岡学園高校~産業能率大学",
+          "ロアッソ熊本"
+        ],
+        "app_player_name": "保竹 駿斗",
+        "birth_date": "2004/06/15",
+        "birthplace": "山梨県",
+        "club": "kumamoto",
+        "final_team": "熊本",
+        "height_cm": 168,
+        "links": {
+          "club_official": "https://roasso-k.com/clubteam/players/3920"
+        },
+        "name": "保竹 駿斗",
+        "number": "42",
+        "official_name": "保竹 駿斗",
+        "position": "MF",
+        "source": "club_official",
+        "source_confidence": "high",
+        "weight_kg": 64
+      },
+      "profile_url": "https://roasso-k.com/clubteam/players/3920",
+      "source_url": "https://roasso-k.com/img/players/3920_big.jpg",
+      "width": 510
+    },
     "吉岡優希": {
       "height": 600,
       "name": "吉岡 優希",

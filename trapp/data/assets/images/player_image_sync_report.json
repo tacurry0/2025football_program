@@ -432,17 +432,6 @@
     },
     {
       "club": "kumamoto",
-      "name": "上林 真斗",
-      "official_name": "上林 真斗",
-      "profile_url": "https://roasso-k.com/clubteam/players/3916",
-      "photo": "./data/assets/official_players/kumamoto/0eddb4b1a71c7a9eb532c85e.webp",
-      "source_url": "https://roasso-k.com/img/players/3916_big.jpg",
-      "width": 510,
-      "height": 600,
-      "native_alpha": false
-    },
-    {
-      "club": "kumamoto",
       "name": "黒木 晃平",
       "official_name": "黒木 晃平",
       "profile_url": "https://roasso-k.com/clubteam/players/2",
@@ -679,6 +668,17 @@
       "profile_url": "https://roasso-k.com/clubteam/players/1672",
       "photo": "./data/assets/official_players/kumamoto/f16e734b21f50b0250469d47.webp",
       "source_url": "https://roasso-k.com/img/players/1672_big.jpg",
+      "width": 510,
+      "height": 600,
+      "native_alpha": false
+    },
+    {
+      "club": "kumamoto",
+      "name": "保竹 駿斗",
+      "official_name": "保竹 駿斗",
+      "profile_url": "https://roasso-k.com/clubteam/players/3920",
+      "photo": "./data/assets/official_players/kumamoto/16db960cad67ff6058eeafe9.webp",
+      "source_url": "https://roasso-k.com/img/players/3920_big.jpg",
       "width": 510,
       "height": 600,
       "native_alpha": false
