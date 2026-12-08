@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-07T02:51:22.808766+00:00",
+  "fetchedAt": "2026-12-08T02:31:55.956049+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -2946,6 +2946,20 @@
       "away_score": null,
       "status": "scheduled",
       "source_url": "https://www.jleague.jp/match/j3/2026/120614"
+    },
+    {
+      "match_id": "2026120916",
+      "season": "2026_2027",
+      "league": "j3",
+      "competition_id": "j3",
+      "date": "2026-12-09",
+      "section": 21,
+      "home": "レノファ山口FC",
+      "away": "ロアッソ熊本",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "source_url": "https://www.jleague.jp/match/j3/2026/120916"
     },
     {
       "match_id": "2026121211",
