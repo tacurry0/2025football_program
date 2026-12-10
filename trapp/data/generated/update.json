@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "season": "2026_2027",
-  "revision": "79da64e2a9d63db9",
-  "checkedAt": "2026-12-08T23:44:56.444288+00:00",
+  "revision": "63b8a006547588ce",
+  "checkedAt": "2026-12-10T03:34:05.250595+00:00",
   "files": {
-    "generated/kumamoto/2026_2027/appearances.json": "fdd3f57bdd240e4fe04f557f80f9576233de4515f41f39a6d6724824b9a0b5bf",
-    "generated/kumamoto/2026_2027/cards.json": "ffac55dc8b2addb3e388b9e76a3b72b13befd961997078b71c59fdbfd5720834",
-    "generated/kumamoto/2026_2027/goals.json": "5bb5ba9212955eee93460d3a05888782c5b965e9da8c99a128cf44232b7ecab4",
-    "generated/kumamoto/2026_2027/matches.json": "2419f046c1402c480045d6ea12ba21279f3b5e3ef776fb2b7aa8634f0d1382d5",
-    "generated/kumamoto/2026_2027/player_analysis.json": "68fa5201dd0aea47e1858043bbd4572aa34337025d9a87ddebdf25f1d1b08dc1",
-    "generated/kumamoto/2026_2027/players.json": "dc1f0edbb69818e232fb53a7f5dfc77edb88151f4d1dc3e788cd67464fa113f7",
-    "generated/kumamoto/all_years_player_analysis.json": "5664fbc6ca75e9a9770a7a312f1217536e575e185d3bcede9d59024cb90c93c8",
+    "generated/kumamoto/2026_2027/appearances.json": "a66b1e84a442983dc917f364252c365ee1a0f55d6088311b8ee47b5d99500aca",
+    "generated/kumamoto/2026_2027/cards.json": "1e95f8af5829036bf69e2618a92dd595fbb55b841a9181a8f38fd01d34d5c982",
+    "generated/kumamoto/2026_2027/goals.json": "00d5b21018dfe443f8c640fd9747ad893bd2603231a27442d871125f2aa930b4",
+    "generated/kumamoto/2026_2027/matches.json": "a9e970bd434a6e0d700a0188b78e41fa6f494205748d9913c8ade63c38b0511b",
+    "generated/kumamoto/2026_2027/player_analysis.json": "aa8f618e0f50bcb981e7ff18acced2c5968e2f8e9411183d54bc0983b9818543",
+    "generated/kumamoto/2026_2027/players.json": "c72bfda5e6d8b61eb764129e4c545826ce1f0f854646c0164c33a8d41a2582aa",
+    "generated/kumamoto/all_years_player_analysis.json": "4b3694186c32e93b6e8a21f1f83d68027ca4ff55ce26fa6904fab04e5c249c63",
     "generated/niigata/2026_2027/appearances.json": "aee1203ac885ed283cc50dda4863eb2ccdbe5469e062aea41c84319740ac4c35",
     "generated/niigata/2026_2027/cards.json": "2dc0c88255fe7f9fa377e50ea5f50effe821b73db19318c108f56a90ae5a6232",
     "generated/niigata/2026_2027/goals.json": "0e84db5d8314d7ec0c99bd1e1299104633e7dc02cc1cb960c463378752968e3a",
@@ -18,15 +18,15 @@
     "generated/niigata/2026_2027/player_analysis.json": "e5b99e68eaeb7b54caed491b8b64eb31a0d14f808d0cf299ba98f5942ee1417b",
     "generated/niigata/2026_2027/players.json": "25dac49468bb43b1923fe80ad103435cb12662f434878a466ad8c06adb113151",
     "generated/niigata/all_years_player_analysis.json": "7e32ee3a6e75b8eda62f2e11384c0a35f5de5641f25715e546f7b61ecdf4a087",
-    "history/kumamoto/2026_2027.json": "dd81c05759afe4ef4644e0297d34e93b432ac468ed65a24df92e5aa908df6a8a",
-    "history/niigata/2026_2027.json": "3ebe4b6bd91c3b03f2bf074ab10126dbf4f05bd829d2eefcaf896c33c1fb492d"
+    "history/kumamoto/2026_2027.json": "d2bb05e11e6f64ffb294903010dbd7dd3fdeee29f1f0298fdfb14c441e4e8524",
+    "history/niigata/2026_2027.json": "22c4e564ce0964b300c71586d211317128eb3553ee07c6bd726c30e2f7f8822b"
   },
   "clubs": {
     "niigata": {
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-09",
+      "through": "2026-12-10",
       "last_match_date": "2026-12-05",
       "matches": 24,
       "players": 33,
@@ -62,10 +62,10 @@
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-09",
-      "last_match_date": "2026-11-29",
-      "matches": 23,
-      "players": 32,
+      "through": "2026-12-10",
+      "last_match_date": "2026-12-09",
+      "matches": 24,
+      "players": 33,
       "scope": "J2/J3・ルヴァンカップ・天皇杯の終了済み公式記録（練習試合・県予選を除く）",
       "sources": [
         "https://www.jleague.jp/match/j3/2026/080815",
@@ -90,7 +90,8 @@
         "https://www.jleague.jp/match/j3/2026/111513",
         "https://www.jleague.jp/match/j3/2026/112203",
         "https://www.jleague.jp/match/j3/2026/112518",
-        "https://www.jleague.jp/match/j3/2026/112914"
+        "https://www.jleague.jp/match/j3/2026/112914",
+        "https://www.jleague.jp/match/j3/2026/120916"
       ]
     }
   }

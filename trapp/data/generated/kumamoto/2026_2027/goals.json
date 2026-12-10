@@ -241,5 +241,14 @@
     "time": "17'",
     "minute": 17,
     "is_own_goal": false
+  },
+  {
+    "match_id": "2026120916",
+    "season": 2027,
+    "player_key": "ベ ジョンミン",
+    "player_name": "ベ ジョンミン",
+    "time": "70'",
+    "minute": 70,
+    "is_own_goal": false
   }
 ]
