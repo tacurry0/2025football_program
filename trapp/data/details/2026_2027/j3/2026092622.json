@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-10T03:34:05.250595+00:00",
+  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 84,
       "source_url": "https://www.jleague.jp/match/j3/2026/092622",
       "j_official_url": "https://www.jleague.jp/match/j3/2026/092622",
-      "detail_fetched_at": "2026-12-10T03:34:05.250595+00:00",
+      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
       "home_starting_members": [
         {
           "name": "近藤 壱成",
@@ -165,11 +165,6 @@
           "out": "藤村 怜"
         },
         {
-          "minute": "77",
-          "in": "中島 大嘉",
-          "out": "田中 翔太"
-        },
-        {
           "minute": "68",
           "in": "相馬 丞",
           "out": "貫 真郷"
@@ -178,6 +173,11 @@
           "minute": "58",
           "in": "下川 太陽",
           "out": "神垣 陸"
+        },
+        {
+          "minute": "77",
+          "in": "中島 大嘉",
+          "out": "田中 翔太"
         },
         {
           "minute": "45",
@@ -333,11 +333,6 @@
           "out": "鹿取 勇斗"
         },
         {
-          "minute": "75",
-          "in": "石原 央羅",
-          "out": "ベ ジョンミン"
-        },
-        {
           "minute": "70",
           "in": "石田 凌太郎",
           "out": "大本 祐槻"
@@ -346,6 +341,11 @@
           "minute": "70",
           "in": "根岸 恵汰",
           "out": "飯星 明良"
+        },
+        {
+          "minute": "75",
+          "in": "石原 央羅",
+          "out": "ベ ジョンミン"
         }
       ],
       "away_cards": [],

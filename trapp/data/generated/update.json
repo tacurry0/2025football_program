@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "season": "2026_2027",
-  "revision": "63b8a006547588ce",
-  "checkedAt": "2026-12-10T03:34:05.250595+00:00",
+  "revision": "1fa83bd579452382",
+  "checkedAt": "2026-12-11T06:06:54.494802+00:00",
   "files": {
     "generated/kumamoto/2026_2027/appearances.json": "a66b1e84a442983dc917f364252c365ee1a0f55d6088311b8ee47b5d99500aca",
-    "generated/kumamoto/2026_2027/cards.json": "1e95f8af5829036bf69e2618a92dd595fbb55b841a9181a8f38fd01d34d5c982",
+    "generated/kumamoto/2026_2027/cards.json": "2630552bf742481e08ecfb3da780fd131b063848e17357774ec3261ab71e4e03",
     "generated/kumamoto/2026_2027/goals.json": "00d5b21018dfe443f8c640fd9747ad893bd2603231a27442d871125f2aa930b4",
     "generated/kumamoto/2026_2027/matches.json": "a9e970bd434a6e0d700a0188b78e41fa6f494205748d9913c8ade63c38b0511b",
     "generated/kumamoto/2026_2027/player_analysis.json": "aa8f618e0f50bcb981e7ff18acced2c5968e2f8e9411183d54bc0983b9818543",
@@ -18,15 +18,15 @@
     "generated/niigata/2026_2027/player_analysis.json": "e5b99e68eaeb7b54caed491b8b64eb31a0d14f808d0cf299ba98f5942ee1417b",
     "generated/niigata/2026_2027/players.json": "25dac49468bb43b1923fe80ad103435cb12662f434878a466ad8c06adb113151",
     "generated/niigata/all_years_player_analysis.json": "7e32ee3a6e75b8eda62f2e11384c0a35f5de5641f25715e546f7b61ecdf4a087",
-    "history/kumamoto/2026_2027.json": "d2bb05e11e6f64ffb294903010dbd7dd3fdeee29f1f0298fdfb14c441e4e8524",
-    "history/niigata/2026_2027.json": "22c4e564ce0964b300c71586d211317128eb3553ee07c6bd726c30e2f7f8822b"
+    "history/kumamoto/2026_2027.json": "7d17c00ccbcf84042e0343c5bb932589e8ca6f57dda6f466f9149abd08baba3e",
+    "history/niigata/2026_2027.json": "7fe94b6af259c0297aeb394eedc43c9ccba3f55e0ecc9207572c94d3758c75c9"
   },
   "clubs": {
     "niigata": {
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-10",
+      "through": "2026-12-11",
       "last_match_date": "2026-12-05",
       "matches": 24,
       "players": 33,
@@ -62,7 +62,7 @@
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-10",
+      "through": "2026-12-11",
       "last_match_date": "2026-12-09",
       "matches": 24,
       "players": 33,

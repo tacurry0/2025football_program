@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j2",
-  "fetchedAt": "2026-12-10T03:34:05.250595+00:00",
+  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 45,
       "source_url": "https://www.jleague.jp/match/j2/2026/120508",
       "j_official_url": "https://www.jleague.jp/match/j2/2026/120508",
-      "detail_fetched_at": "2026-12-10T03:34:05.250595+00:00",
+      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
       "home_starting_members": [
         {
           "name": "田川 知樹",
@@ -160,6 +160,11 @@
           "out": "アマドゥ バカヨコ"
         },
         {
+          "minute": "63",
+          "in": "青木 亮太",
+          "out": "キム ゴヌン"
+        },
+        {
           "minute": "73",
           "in": "白井 陽斗",
           "out": "唐山 翔自"
@@ -168,11 +173,6 @@
           "minute": "73",
           "in": "宮澤 裕樹",
           "out": "木實 快斗"
-        },
-        {
-          "minute": "63",
-          "in": "青木 亮太",
-          "out": "キム ゴヌン"
         },
         {
           "minute": "45",

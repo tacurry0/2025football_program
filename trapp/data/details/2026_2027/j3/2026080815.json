@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-10T03:34:05.250595+00:00",
+  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 87,
       "source_url": "https://www.jleague.jp/match/j3/2026/080815",
       "j_official_url": "https://www.jleague.jp/match/j3/2026/080815",
-      "detail_fetched_at": "2026-12-10T03:34:05.250595+00:00",
+      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
       "home_starting_members": [
         {
           "name": "金 珉浩",
@@ -165,11 +165,6 @@
           "out": "前田 泰良"
         },
         {
-          "minute": "80",
-          "in": "神戸 康輔",
-          "out": "竹内 崇人"
-        },
-        {
           "minute": "72",
           "in": "奥山 洋平",
           "out": "中山 陸"
@@ -178,6 +173,11 @@
           "minute": "72",
           "in": "タナウット",
           "out": "佐々木 快"
+        },
+        {
+          "minute": "80",
+          "in": "神戸 康輔",
+          "out": "竹内 崇人"
         }
       ],
       "home_cards": [
@@ -324,16 +324,6 @@
           "out": "永井 颯太"
         },
         {
-          "minute": "76",
-          "in": "鹿取 勇斗",
-          "out": "飯星 明良"
-        },
-        {
-          "minute": "76",
-          "in": "石原 央羅",
-          "out": "ベ ジョンミン"
-        },
-        {
           "minute": "72",
           "in": "松田 詠太郎",
           "out": "大本 祐槻"
@@ -342,6 +332,16 @@
           "minute": "72",
           "in": "飯星 明良",
           "out": "三島 頌平"
+        },
+        {
+          "minute": "76",
+          "in": "鹿取 勇斗",
+          "out": "飯星 明良"
+        },
+        {
+          "minute": "76",
+          "in": "石原 央羅",
+          "out": "ベ ジョンミン"
         }
       ],
       "away_cards": [],

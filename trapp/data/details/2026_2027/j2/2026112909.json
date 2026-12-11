@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j2",
-  "fetchedAt": "2026-12-10T03:34:05.250595+00:00",
+  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 58,
       "source_url": "https://www.jleague.jp/match/j2/2026/112909",
       "j_official_url": "https://www.jleague.jp/match/j2/2026/112909",
-      "detail_fetched_at": "2026-12-10T03:34:05.250595+00:00",
+      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
       "home_starting_members": [
         {
           "name": "バウマン",
@@ -155,16 +155,6 @@
       ],
       "home_substitutions": [
         {
-          "minute": "90+2",
-          "in": "石山 青空",
-          "out": "星 雄次"
-        },
-        {
-          "minute": "84",
-          "in": "イウリ カスティーリョ",
-          "out": "若月 大和"
-        },
-        {
           "minute": "84",
           "in": "佐藤 海宏",
           "out": "笠井 佳祐"
@@ -173,6 +163,16 @@
           "minute": "84",
           "in": "古長谷 千博",
           "out": "シマブク カズヨシ"
+        },
+        {
+          "minute": "90+2",
+          "in": "石山 青空",
+          "out": "星 雄次"
+        },
+        {
+          "minute": "84",
+          "in": "イウリ カスティーリョ",
+          "out": "若月 大和"
         },
         {
           "minute": "73",

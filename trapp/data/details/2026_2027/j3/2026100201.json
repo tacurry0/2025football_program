@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-10T03:34:05.250595+00:00",
+  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 55,
       "source_url": "https://www.jleague.jp/match/j3/2026/100201",
       "j_official_url": "https://www.jleague.jp/match/j3/2026/100201",
-      "detail_fetched_at": "2026-12-10T03:34:05.250595+00:00",
+      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
       "home_starting_members": [
         {
           "name": "伊東 倖希",
@@ -160,9 +160,9 @@
           "out": "人見 拓哉"
         },
         {
-          "minute": "45",
-          "in": "北條 真汰",
-          "out": "山口 隆希"
+          "minute": "63",
+          "in": "松原 海斗",
+          "out": "日野 友貴"
         },
         {
           "minute": "45",
@@ -175,9 +175,9 @@
           "out": "三宅 海斗"
         },
         {
-          "minute": "63",
-          "in": "松原 海斗",
-          "out": "日野 友貴"
+          "minute": "45",
+          "in": "北條 真汰",
+          "out": "山口 隆希"
         }
       ],
       "home_cards": [
