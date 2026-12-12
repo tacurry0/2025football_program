@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
+  "fetchedAt": "2026-12-12T06:06:17.032067+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 79,
       "source_url": "https://www.jleague.jp/match/j3/2026/120916",
       "j_official_url": "https://www.jleague.jp/match/j3/2026/120916",
-      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
+      "detail_fetched_at": "2026-12-12T06:06:17.032067+00:00",
       "home_starting_members": [
         {
           "name": "内山 圭",
@@ -160,11 +160,6 @@
           "out": "沼田 航征"
         },
         {
-          "minute": "67",
-          "in": "山本 駿亮",
-          "out": "藤岡 浩介"
-        },
-        {
           "minute": "83",
           "in": "伊藤 拓巳",
           "out": "田邉 光平"
@@ -173,6 +168,11 @@
           "minute": "83",
           "in": "渡邉 颯太",
           "out": "郡司 璃来"
+        },
+        {
+          "minute": "67",
+          "in": "山本 駿亮",
+          "out": "藤岡 浩介"
         },
         {
           "minute": "67",

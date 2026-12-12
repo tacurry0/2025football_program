@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "leaguecup",
-  "fetchedAt": "2026-12-11T06:06:54.494802+00:00",
+  "fetchedAt": "2026-12-12T06:06:17.032067+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 81,
       "source_url": "https://www.jleague.jp/match/leaguecup/2026/092909",
       "j_official_url": "https://www.jleague.jp/match/leaguecup/2026/092909",
-      "detail_fetched_at": "2026-12-11T06:06:54.494802+00:00",
+      "detail_fetched_at": "2026-12-12T06:06:17.032067+00:00",
       "home_starting_members": [
         {
           "name": "佐藤 優也",
@@ -325,16 +325,6 @@
         },
         {
           "minute": "79",
-          "in": "山市 秀翔",
-          "out": "伊藤 達哉"
-        },
-        {
-          "minute": "79",
-          "in": "長 璃喜",
-          "out": "マルシーニョ"
-        },
-        {
-          "minute": "79",
           "in": "家長 昭博",
           "out": "持山 匡佑"
         },
@@ -342,6 +332,16 @@
           "minute": "69",
           "in": "橘田 健人",
           "out": "山本 悠樹"
+        },
+        {
+          "minute": "79",
+          "in": "山市 秀翔",
+          "out": "伊藤 達哉"
+        },
+        {
+          "minute": "79",
+          "in": "長 璃喜",
+          "out": "マルシーニョ"
         }
       ],
       "away_cards": [
