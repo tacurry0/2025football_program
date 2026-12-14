@@ -2,9 +2,9 @@
   "season": "2026_2027",
   "label": "2026/27",
   "analysis_year": 2027,
-  "through": "2026-12-13",
-  "last_match_date": "2026-12-05",
-  "matches": 24,
+  "through": "2026-12-14",
+  "last_match_date": "2026-12-13",
+  "matches": 25,
   "players": 33,
   "scope": "J2/J3・ルヴァンカップ・天皇杯の終了済み公式記録（練習試合・県予選を除く）",
   "sources": [
@@ -31,6 +31,7 @@
     "https://www.jleague.jp/match/j2/2026/112111",
     "https://www.jleague.jp/match/j2/2026/112508",
     "https://www.jleague.jp/match/j2/2026/112909",
-    "https://www.jleague.jp/match/j2/2026/120508"
+    "https://www.jleague.jp/match/j2/2026/120508",
+    "https://www.jleague.jp/match/j2/2026/121311"
   ]
 }

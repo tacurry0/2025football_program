@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "status": 200,
+  "season": "2026_2027",
+  "league": "j2",
+  "fetchedAt": "2026-12-14T03:57:51.736804+00:00",
+  "stale": false,
+  "complete": true,
+  "data": [
+    {
+      "match_id": "2026121311",
+      "season": "2026_2027",
+      "league": "j2",
+      "competition_id": "j2",
+      "competition": "明治安田J2リーグ",
+      "date": "2026-12-13",
+      "time": "14:03",
+      "round": "第22節",
+      "home": "ジュビロ磐田",
+      "away": "アルビレックス新潟",
+      "home_score": 0,
+      "away_score": 6,
+      "status": "finished",
+      "venue": "ヤマハスタジアム",
+      "attendance": 12725,
+      "weather": "曇り",
+      "temperature": "20.7",
+      "humidity": 39,
+      "source_url": "https://www.jleague.jp/match/j2/2026/121311",
+      "j_official_url": "https://www.jleague.jp/match/j2/2026/121311",
+      "detail_fetched_at": "2026-12-14T03:57:51.736804+00:00",
+      "home_starting_members": [
+        {
+          "name": "牲川 歩見",
+          "position": "GK",
+          "number": "16",
+          "player_id": "1200619"
+        },
+        {
+          "name": "ダニーロ",
+          "position": "DF",
+          "number": "2",
+          "player_id": "1650818"
+        },
+        {
+          "name": "松原 后",
+          "position": "DF",
+          "number": "4",
+          "player_id": "1500481"
+        },
+        {
+          "name": "ユーリ ララ",
+          "position": "DF",
+          "number": "15",
+          "player_id": "1627566"
+        },
+        {
+          "name": "桑原 航太",
+          "position": "DF",
+          "number": "29",
+          "player_id": "1647379"
+        },
+        {
+          "name": "金子 大毅",
+          "position": "MF",
+          "number": "6",
+          "player_id": "1600027"
+        },
+        {
+          "name": "小原 基樹",
+          "position": "MF",
+          "number": "14",
+          "player_id": "1635360"
+        },
+        {
+          "name": "イアゴ テレス",
+          "position": "MF",
+          "number": "31",
+          "player_id": "1657620"
+        },
+        {
+          "name": "川﨑 一輝",
+          "position": "MF",
+          "number": "37",
+          "player_id": "1629422"
+        },
+        {
+          "name": "マテウス ペイショット",
+          "position": "FW",
+          "number": "11",
+          "player_id": "1645964"
+        },
+        {
+          "name": "野澤 零温",
+          "position": "FW",
+          "number": "19",
+          "player_id": "1627742"
+        }
+      ],
+      "home_bench_members": [
+        {
+          "name": "川島 永嗣",
+          "position": "GK",
+          "number": "1",
+          "player_id": "3892"
+        },
+        {
+          "name": "加藤 大育",
+          "position": "DF",
+          "number": "20",
+          "player_id": "1640670"
+        },
+        {
+          "name": "山﨑 浩介",
+          "position": "DF",
+          "number": "30",
+          "player_id": "1617907"
+        },
+        {
+          "name": "吉村 瑠晟",
+          "position": "DF",
+          "number": "36",
+          "player_id": "1647013"
+        },
+        {
+          "name": "上原 力也",
+          "position": "MF",
+          "number": "7",
+          "player_id": "1500485"
+        },
+        {
+          "name": "井上 潮音",
+          "position": "MF",
+          "number": "18",
+          "player_id": "1501594"
+        },
+        {
+          "name": "乾 貴士",
+          "position": "MF",
+          "number": "23",
+          "player_id": "700799"
+        },
+        {
+          "name": "小池 直矢",
+          "position": "MF",
+          "number": "25",
+          "player_id": "1643239"
+        },
+        {
+          "name": "渡邉 りょう",
+          "position": "FW",
+          "number": "9",
+          "player_id": "1624402"
+        }
+      ],
+      "home_substitutions": [
+        {
+          "minute": "76",
+          "in": "渡邉 りょう",
+          "out": "小原 基樹"
+        },
+        {
+          "minute": "60",
+          "in": "上原 力也",
+          "out": "ユーリ ララ"
+        },
+        {
+          "minute": "45",
+          "in": "吉村 瑠晟",
+          "out": "桑原 航太"
+        },
+        {
+          "minute": "45",
+          "in": "小池 直矢",
+          "out": "野澤 零温"
+        },
+        {
+          "minute": "45",
+          "in": "乾 貴士",
+          "out": "イアゴ テレス"
+        }
+      ],
+      "home_cards": [
+        {
+          "minute": "89",
+          "player": "松原 后",
+          "card": "yellow"
+        }
+      ],
+      "home_goals": [],
+      "away_starting_members": [
+        {
+          "name": "内山 翔太",
+          "position": "GK",
+          "number": "71",
+          "player_id": "1641153"
+        },
+        {
+          "name": "ジェイソン ゲリア",
+          "position": "DF",
+          "number": "2",
+          "player_id": "1400631"
+        },
+        {
+          "name": "加藤 徹也",
+          "position": "DF",
+          "number": "3",
+          "player_id": "1624569"
+        },
+        {
+          "name": "早川 史哉",
+          "position": "DF",
+          "number": "15",
+          "player_id": "1100292"
+        },
+        {
+          "name": "関口 正大",
+          "position": "DF",
+          "number": "30",
+          "player_id": "1630145"
+        },
+        {
+          "name": "笠井 佳祐",
+          "position": "MF",
+          "number": "6",
+          "player_id": "1635487"
+        },
+        {
+          "name": "白井 永地",
+          "position": "MF",
+          "number": "8",
+          "player_id": "1400079"
+        },
+        {
+          "name": "シマブク カズヨシ",
+          "position": "MF",
+          "number": "17",
+          "player_id": "1634153"
+        },
+        {
+          "name": "星 雄次",
+          "position": "MF",
+          "number": "19",
+          "player_id": "1500624"
+        },
+        {
+          "name": "大澤 朋也",
+          "position": "FW",
+          "number": "16",
+          "player_id": "1631739"
+        },
+        {
+          "name": "若月 大和",
+          "position": "FW",
+          "number": "18",
+          "player_id": "1624852"
+        }
+      ],
+      "away_bench_members": [
+        {
+          "name": "吉満 大介",
+          "position": "GK",
+          "number": "23",
+          "player_id": "1500453"
+        },
+        {
+          "name": "舞行龍ジェームズ",
+          "position": "DF",
+          "number": "5",
+          "player_id": "800193"
+        },
+        {
+          "name": "舩木 翔",
+          "position": "DF",
+          "number": "77",
+          "player_id": "1600516"
+        },
+        {
+          "name": "落合 陸",
+          "position": "MF",
+          "number": "13",
+          "player_id": "1636525"
+        },
+        {
+          "name": "古長谷 千博",
+          "position": "MF",
+          "number": "14",
+          "player_id": "1645923"
+        },
+        {
+          "name": "石山 青空",
+          "position": "MF",
+          "number": "40",
+          "player_id": "1634114"
+        },
+        {
+          "name": "イウリ カスティーリョ",
+          "position": "FW",
+          "number": "9",
+          "player_id": "1629399"
+        },
+        {
+          "name": "桑山 侃士",
+          "position": "FW",
+          "number": "32",
+          "player_id": "1641528"
+        },
+        {
+          "name": "小西 利空",
+          "position": "FW",
+          "number": "45",
+          "player_id": "1651805"
+        }
+      ],
+      "away_substitutions": [
+        {
+          "minute": "87",
+          "in": "小西 利空",
+          "out": "笠井 佳祐"
+        },
+        {
+          "minute": "78",
+          "in": "古長谷 千博",
+          "out": "大澤 朋也"
+        },
+        {
+          "minute": "78",
+          "in": "舞行龍ジェームズ",
+          "out": "ジェイソン ゲリア"
+        },
+        {
+          "minute": "78",
+          "in": "桑山 侃士",
+          "out": "若月 大和"
+        },
+        {
+          "minute": "66",
+          "in": "舩木 翔",
+          "out": "星 雄次"
+        }
+      ],
+      "away_cards": [
+        {
+          "minute": "76",
+          "player": "関口 正大",
+          "card": "yellow"
+        },
+        {
+          "minute": "4",
+          "player": "星 雄次",
+          "card": "yellow"
+        }
+      ],
+      "away_goals": [
+        {
+          "scorer": "ダニーロ",
+          "minute": "22",
+          "own_goal": true
+        },
+        {
+          "scorer": "笠井 佳祐",
+          "minute": "25",
+          "own_goal": false
+        },
+        {
+          "scorer": "若月 大和",
+          "minute": "42",
+          "own_goal": false
+        },
+        {
+          "scorer": "笠井 佳祐",
+          "minute": "70",
+          "own_goal": false
+        },
+        {
+          "scorer": "桑山 侃士",
+          "minute": "84",
+          "own_goal": false
+        },
+        {
+          "scorer": "加藤 徹也",
+          "minute": "90",
+          "own_goal": false
+        }
+      ],
+      "home_manager": "秋葉 忠宏",
+      "away_manager": "船越 優蔵",
+      "detail_complete": true,
+      "referee": "先立 圭吾",
+      "assistant_referees": "若宮 健治、佐藤 浩太",
+      "fourth_official": "清水 修平"
+    }
+  ]
+}

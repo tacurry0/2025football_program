@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-13T04:52:00.288837+00:00",
+  "fetchedAt": "2026-12-14T03:57:51.736804+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -3040,9 +3040,9 @@
       "section": 22,
       "home": "ロアッソ熊本",
       "away": "ツエーゲン金沢",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 2,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j3/2026/121312"
     },
     {
@@ -3054,9 +3054,9 @@
       "section": 22,
       "home": "栃木SC",
       "away": "FC岐阜",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 3,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j3/2026/121313"
     },
     {
@@ -3068,9 +3068,9 @@
       "section": 22,
       "home": "カマタマーレ讃岐",
       "away": "愛媛FC",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j3/2026/121314"
     },
     {
@@ -3082,9 +3082,9 @@
       "section": 22,
       "home": "高知ユナイテッドSC",
       "away": "レノファ山口FC",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 2,
+      "away_score": 3,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j3/2026/121315"
     },
     {
@@ -3096,9 +3096,9 @@
       "section": 22,
       "home": "鹿児島ユナイテッドFC",
       "away": "松本山雅FC",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 2,
+      "away_score": 2,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j3/2026/121316"
     }
   ],

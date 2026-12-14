@@ -178,5 +178,23 @@
     "type": "警告",
     "time": "84'",
     "minute": 84
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "関口 正大",
+    "player_name": "関口 正大",
+    "type": "警告",
+    "time": "76'",
+    "minute": 76
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "星 雄次",
+    "player_name": "星 雄次",
+    "type": "警告",
+    "time": "4'",
+    "minute": 4
   }
 ]

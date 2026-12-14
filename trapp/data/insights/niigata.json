@@ -1,5 +1,5 @@
 {
-  "through": "2026-12-13",
+  "through": "2026-12-14",
   "data": [
     {
       "date": "1999/03/14",
@@ -14898,6 +14898,19 @@
       "pk_away_score": "",
       "source_url": "https://www.jleague.jp/match/j2/2026/120508",
       "match_id": "2026120508"
+    },
+    {
+      "date": "2026-12-13",
+      "home": "ジュビロ磐田",
+      "away": "アルビレックス新潟",
+      "home_score": 0,
+      "away_score": 6,
+      "status": "finished",
+      "competition": "明治安田J2リーグ",
+      "pk_home_score": "",
+      "pk_away_score": "",
+      "source_url": "https://www.jleague.jp/match/j2/2026/121311",
+      "match_id": "2026121311"
     }
   ]
 }

@@ -250,5 +250,23 @@
     "time": "70'",
     "minute": 70,
     "is_own_goal": false
+  },
+  {
+    "match_id": "2026121312",
+    "season": 2027,
+    "player_key": "飯星 明良",
+    "player_name": "飯星 明良",
+    "time": "24'",
+    "minute": 24,
+    "is_own_goal": false
+  },
+  {
+    "match_id": "2026121312",
+    "season": 2027,
+    "player_key": "三品 直哉",
+    "player_name": "三品 直哉",
+    "time": "65'",
+    "minute": 65,
+    "is_own_goal": false
   }
 ]

@@ -22,7 +22,7 @@
     "assistant_referees": "佐藤 裕一、竹内 清人",
     "fourth_official": "山本 凌",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -153,22 +153,22 @@
       "manager": "シュタルフ 悠紀リヒャルト",
       "substitutions": [
         {
+          "name": "島川 俊郎",
+          "in_out": "▽",
+          "time": "90'"
+        },
+        {
+          "name": "徳永 裕大",
+          "in_out": "▲",
+          "time": "90'"
+        },
+        {
           "name": "前田 泰良",
           "in_out": "▽",
           "time": "80'"
         },
         {
           "name": "棚橋 尭士",
-          "in_out": "▲",
-          "time": "80'"
-        },
-        {
-          "name": "竹内 崇人",
-          "in_out": "▽",
-          "time": "80'"
-        },
-        {
-          "name": "神戸 康輔",
           "in_out": "▲",
           "time": "80'"
         },
@@ -193,14 +193,14 @@
           "time": "72'"
         },
         {
-          "name": "島川 俊郎",
+          "name": "竹内 崇人",
           "in_out": "▽",
-          "time": "90'"
+          "time": "80'"
         },
         {
-          "name": "徳永 裕大",
+          "name": "神戸 康輔",
           "in_out": "▲",
-          "time": "90'"
+          "time": "80'"
         }
       ],
       "cards": [
@@ -422,7 +422,7 @@
     "assistant_referees": "正木 篤志、宇田 賢史",
     "fourth_official": "松原 寛人",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -848,7 +848,7 @@
     "assistant_referees": "西田 裕貴、横山 卓哉",
     "fourth_official": "佐々木 翔平",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "6",
     "pk_away_score": "5",
     "home_details": {
@@ -1263,7 +1263,7 @@
     "assistant_referees": "鶴岡 泰樹、佐藤 浩太",
     "fourth_official": "野際 祐史",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -1404,26 +1404,6 @@
           "time": "86'"
         },
         {
-          "name": "三島 頌平",
-          "in_out": "▽",
-          "time": "73'"
-        },
-        {
-          "name": "鹿取 勇斗",
-          "in_out": "▲",
-          "time": "73'"
-        },
-        {
-          "name": "永井 颯太",
-          "in_out": "▽",
-          "time": "73'"
-        },
-        {
-          "name": "小澤 秀充",
-          "in_out": "▲",
-          "time": "73'"
-        },
-        {
           "name": "松田 詠太郎",
           "in_out": "▽",
           "time": "62'"
@@ -1442,6 +1422,26 @@
           "name": "戸田 峻平",
           "in_out": "▲",
           "time": "62'"
+        },
+        {
+          "name": "三島 頌平",
+          "in_out": "▽",
+          "time": "73'"
+        },
+        {
+          "name": "鹿取 勇斗",
+          "in_out": "▲",
+          "time": "73'"
+        },
+        {
+          "name": "永井 颯太",
+          "in_out": "▽",
+          "time": "73'"
+        },
+        {
+          "name": "小澤 秀充",
+          "in_out": "▲",
+          "time": "73'"
         }
       ],
       "cards": []
@@ -1585,16 +1585,6 @@
           "time": "87'"
         },
         {
-          "name": "野嶋 圭人",
-          "in_out": "▽",
-          "time": "45'"
-        },
-        {
-          "name": "樋口 叶",
-          "in_out": "▲",
-          "time": "45'"
-        },
-        {
           "name": "吉澤 柊",
           "in_out": "▽",
           "time": "80'"
@@ -1613,6 +1603,16 @@
           "name": "吉田 桂介",
           "in_out": "▲",
           "time": "80'"
+        },
+        {
+          "name": "野嶋 圭人",
+          "in_out": "▽",
+          "time": "45'"
+        },
+        {
+          "name": "樋口 叶",
+          "in_out": "▲",
+          "time": "45'"
         },
         {
           "name": "田中 康介",
@@ -1657,7 +1657,7 @@
     "assistant_referees": "山口 隆平、森 陽平",
     "fourth_official": "原田 大輔",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -2077,7 +2077,7 @@
     "assistant_referees": "友政 利貴、髙木 翔",
     "fourth_official": "野際 祐史",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -2487,7 +2487,7 @@
     "assistant_referees": "佐藤 裕一、山口 大輔",
     "fourth_official": "島﨑 亮典",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -2618,6 +2618,16 @@
       "manager": "片野坂 知宏",
       "substitutions": [
         {
+          "name": "三品 直哉",
+          "in_out": "▽",
+          "time": "83'"
+        },
+        {
+          "name": "渡邉 怜歩",
+          "in_out": "▲",
+          "time": "83'"
+        },
+        {
           "name": "小澤 秀充",
           "in_out": "▽",
           "time": "66'"
@@ -2636,16 +2646,6 @@
           "name": "ベ ジョンミン",
           "in_out": "▲",
           "time": "66'"
-        },
-        {
-          "name": "三品 直哉",
-          "in_out": "▽",
-          "time": "83'"
-        },
-        {
-          "name": "渡邉 怜歩",
-          "in_out": "▲",
-          "time": "83'"
         },
         {
           "name": "大本 祐槻",
@@ -2916,7 +2916,7 @@
     "assistant_referees": "高橋 悠、松田 信清",
     "fourth_official": "大崎 翼",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -3047,6 +3047,16 @@
       "manager": "寺田 周平",
       "substitutions": [
         {
+          "name": "岡田 優希",
+          "in_out": "▽",
+          "time": "84'"
+        },
+        {
+          "name": "藤田 仁朗",
+          "in_out": "▲",
+          "time": "84'"
+        },
+        {
           "name": "狩野 海晟",
           "in_out": "▽",
           "time": "64'"
@@ -3075,16 +3085,6 @@
           "name": "鈴 直樹",
           "in_out": "▲",
           "time": "45'"
-        },
-        {
-          "name": "岡田 優希",
-          "in_out": "▽",
-          "time": "84'"
-        },
-        {
-          "name": "藤田 仁朗",
-          "in_out": "▲",
-          "time": "84'"
         }
       ],
       "cards": []
@@ -3315,7 +3315,7 @@
     "assistant_referees": "宮原 一也、鈴木 隆太",
     "fourth_official": "上田 隆生",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -3710,7 +3710,7 @@
     "assistant_referees": "金次 雄之介、鈴木 渓",
     "fourth_official": "永野 貴大",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -4129,7 +4129,7 @@
     "assistant_referees": "津野 洋平、小出 貴彦",
     "fourth_official": "吉田 哲朗",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -4462,26 +4462,6 @@
           "time": "89'"
         },
         {
-          "name": "持山 匡佑",
-          "in_out": "▽",
-          "time": "79'"
-        },
-        {
-          "name": "家長 昭博",
-          "in_out": "▲",
-          "time": "79'"
-        },
-        {
-          "name": "山本 悠樹",
-          "in_out": "▽",
-          "time": "69'"
-        },
-        {
-          "name": "橘田 健人",
-          "in_out": "▲",
-          "time": "69'"
-        },
-        {
           "name": "伊藤 達哉",
           "in_out": "▽",
           "time": "79'"
@@ -4500,6 +4480,26 @@
           "name": "長 璃喜",
           "in_out": "▲",
           "time": "79'"
+        },
+        {
+          "name": "持山 匡佑",
+          "in_out": "▽",
+          "time": "79'"
+        },
+        {
+          "name": "家長 昭博",
+          "in_out": "▲",
+          "time": "79'"
+        },
+        {
+          "name": "山本 悠樹",
+          "in_out": "▽",
+          "time": "69'"
+        },
+        {
+          "name": "橘田 健人",
+          "in_out": "▲",
+          "time": "69'"
         }
       ],
       "cards": [
@@ -4540,7 +4540,7 @@
     "assistant_referees": "伊勢 裕介、中山 友希",
     "fourth_official": "多喜 功",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -4946,7 +4946,7 @@
     "assistant_referees": "数原 武志、金渕 佑亮",
     "fourth_official": "松原 寛人",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -5356,7 +5356,7 @@
     "assistant_referees": "池田 一洋、髙木 翔",
     "fourth_official": "竹田 敬幸",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -5764,7 +5764,7 @@
     "assistant_referees": "伊勢 裕介、美川 笙乃",
     "fourth_official": "島﨑 亮典",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -6171,7 +6171,7 @@
     "assistant_referees": "佐藤 浩太、宮尾 駿希",
     "fourth_official": "鍋田 雄飛",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -6596,7 +6596,7 @@
     "assistant_referees": "宇田川 恭弘、原田 雅士",
     "fourth_official": "佐々木 康介",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -7012,7 +7012,7 @@
     "assistant_referees": "山口 大輔、安川 公規",
     "fourth_official": "村田 裕紀",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -7415,7 +7415,7 @@
     "assistant_referees": "佐藤 裕一、金次 雄之介",
     "fourth_official": "鍋田 雄飛",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -7824,7 +7824,7 @@
     "assistant_referees": "西尾 英朗、高橋 悠",
     "fourth_official": "礪波 壮一朗",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -8231,7 +8231,7 @@
     "assistant_referees": "原田 大輔、竹内 清人",
     "fourth_official": "島﨑 亮典",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -8642,7 +8642,7 @@
     "assistant_referees": "山口 大輔、鈴木 隆太",
     "fourth_official": "佐藤 駿",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -8783,6 +8783,16 @@
           "time": "87'"
         },
         {
+          "name": "曽田 一騎",
+          "in_out": "▽",
+          "time": "78'"
+        },
+        {
+          "name": "幸喜 祐心",
+          "in_out": "▲",
+          "time": "78'"
+        },
+        {
           "name": "浅川 隼人",
           "in_out": "▽",
           "time": "62'"
@@ -8801,16 +8811,6 @@
           "name": "井堀 二昭",
           "in_out": "▲",
           "time": "62'"
-        },
-        {
-          "name": "曽田 一騎",
-          "in_out": "▽",
-          "time": "78'"
-        },
-        {
-          "name": "幸喜 祐心",
-          "in_out": "▲",
-          "time": "78'"
         },
         {
           "name": "高柳 郁弥",
@@ -8965,26 +8965,6 @@
       "manager": "片野坂 知宏",
       "substitutions": [
         {
-          "name": "三島 頌平",
-          "in_out": "▽",
-          "time": "73'"
-        },
-        {
-          "name": "吉岡 優希",
-          "in_out": "▲",
-          "time": "73'"
-        },
-        {
-          "name": "三品 直哉",
-          "in_out": "▽",
-          "time": "58'"
-        },
-        {
-          "name": "渡邉 怜歩",
-          "in_out": "▲",
-          "time": "58'"
-        },
-        {
           "name": "藤井 皓也",
           "in_out": "▽",
           "time": "77'"
@@ -8993,6 +8973,16 @@
           "name": "中山 大耀",
           "in_out": "▲",
           "time": "77'"
+        },
+        {
+          "name": "三島 頌平",
+          "in_out": "▽",
+          "time": "73'"
+        },
+        {
+          "name": "吉岡 優希",
+          "in_out": "▲",
+          "time": "73'"
         },
         {
           "name": "黒木 晃平",
@@ -9011,6 +9001,16 @@
         },
         {
           "name": "石原 央羅",
+          "in_out": "▲",
+          "time": "58'"
+        },
+        {
+          "name": "三品 直哉",
+          "in_out": "▽",
+          "time": "58'"
+        },
+        {
+          "name": "渡邉 怜歩",
           "in_out": "▲",
           "time": "58'"
         }
@@ -9053,7 +9053,7 @@
     "assistant_referees": "桜井 大介、鈴木 渓",
     "fourth_official": "松原 寛人",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -9456,7 +9456,7 @@
     "assistant_referees": "緒方 孝浩、金渕 佑亮",
     "fourth_official": "横山 卓哉",
     "detail_complete": true,
-    "source_fetched_at": "2026-12-13T04:52:00.288837+00:00",
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
     "pk_home_score": "",
     "pk_away_score": "",
     "home_details": {
@@ -9861,5 +9861,409 @@
         "time": "70'"
       }
     ]
+  },
+  {
+    "match_card_id": "2026121312",
+    "url": "https://www.jleague.jp/match/j3/2026/121312",
+    "season": "2027",
+    "season_id": "2026_2027",
+    "competition": "明治安田J3リーグ",
+    "competition_id": "j3",
+    "section": "第22節",
+    "date": "2026-12-13",
+    "kickoff": "13:03",
+    "stadium": "えがお健康スタジアム",
+    "attendance": 9523,
+    "weather": "雨",
+    "temperature": "12.4",
+    "humidity": 90,
+    "home_team": "ロアッソ熊本",
+    "away_team": "ツエーゲン金沢",
+    "home_score": 2,
+    "away_score": 0,
+    "referee": "矢野 浩平",
+    "assistant_referees": "大田 智寛、大藤 翔平",
+    "fourth_official": "鍋田 雄飛",
+    "detail_complete": true,
+    "source_fetched_at": "2026-12-14T03:57:51.736804+00:00",
+    "pk_home_score": "",
+    "pk_away_score": "",
+    "home_details": {
+      "starting": [
+        {
+          "name": "佐藤 優也",
+          "position": "GK",
+          "number": "23",
+          "player_id": "400737"
+        },
+        {
+          "name": "薬師田 澪",
+          "position": "DF",
+          "number": "4",
+          "player_id": "1639771"
+        },
+        {
+          "name": "李 泰河",
+          "position": "DF",
+          "number": "24",
+          "player_id": "1650522"
+        },
+        {
+          "name": "伊藤 颯真",
+          "position": "DF",
+          "number": "35",
+          "player_id": "1651811"
+        },
+        {
+          "name": "藤井 皓也",
+          "position": "MF",
+          "number": "7",
+          "player_id": "1642047"
+        },
+        {
+          "name": "飯星 明良",
+          "position": "MF",
+          "number": "13",
+          "player_id": "1650519"
+        },
+        {
+          "name": "三島 頌平",
+          "position": "MF",
+          "number": "15",
+          "player_id": "1618094"
+        },
+        {
+          "name": "松田 詠太郎",
+          "position": "MF",
+          "number": "22",
+          "player_id": "1629502"
+        },
+        {
+          "name": "三品 直哉",
+          "position": "MF",
+          "number": "29",
+          "player_id": "1645029"
+        },
+        {
+          "name": "小澤 秀充",
+          "position": "MF",
+          "number": "37",
+          "player_id": "1636277"
+        },
+        {
+          "name": "ベ ジョンミン",
+          "position": "FW",
+          "number": "9",
+          "player_id": "1645922"
+        }
+      ],
+      "substitutes": [
+        {
+          "name": "佐藤 史騎",
+          "position": "GK",
+          "number": "1",
+          "player_id": "1641507"
+        },
+        {
+          "name": "大西 遼太郎",
+          "position": "DF",
+          "number": "3",
+          "player_id": "1624509"
+        },
+        {
+          "name": "渡邉 怜歩",
+          "position": "MF",
+          "number": "11",
+          "player_id": "1647675"
+        },
+        {
+          "name": "永井 颯太",
+          "position": "MF",
+          "number": "17",
+          "player_id": "1633168"
+        },
+        {
+          "name": "吉岡 優希",
+          "position": "MF",
+          "number": "28",
+          "player_id": "1646514"
+        },
+        {
+          "name": "中島 永弥",
+          "position": "MF",
+          "number": "34",
+          "player_id": "1657648"
+        },
+        {
+          "name": "石田 凌太郎",
+          "position": "MF",
+          "number": "39",
+          "player_id": "1619231"
+        },
+        {
+          "name": "石原 央羅",
+          "position": "FW",
+          "number": "14",
+          "player_id": "1647350"
+        },
+        {
+          "name": "中山 大耀",
+          "position": "FW",
+          "number": "32",
+          "player_id": "1657646"
+        }
+      ],
+      "manager": "片野坂 知宏",
+      "substitutions": [
+        {
+          "name": "藤井 皓也",
+          "in_out": "▽",
+          "time": "73'"
+        },
+        {
+          "name": "石原 央羅",
+          "in_out": "▲",
+          "time": "73'"
+        },
+        {
+          "name": "小澤 秀充",
+          "in_out": "▽",
+          "time": "73'"
+        },
+        {
+          "name": "永井 颯太",
+          "in_out": "▲",
+          "time": "73'"
+        },
+        {
+          "name": "三島 頌平",
+          "in_out": "▽",
+          "time": "73'"
+        },
+        {
+          "name": "吉岡 優希",
+          "in_out": "▲",
+          "time": "73'"
+        },
+        {
+          "name": "ベ ジョンミン",
+          "in_out": "▽",
+          "time": "85'"
+        },
+        {
+          "name": "中山 大耀",
+          "in_out": "▲",
+          "time": "85'"
+        },
+        {
+          "name": "松田 詠太郎",
+          "in_out": "▽",
+          "time": "64'"
+        },
+        {
+          "name": "石田 凌太郎",
+          "in_out": "▲",
+          "time": "64'"
+        }
+      ],
+      "cards": []
+    },
+    "home_goals": [
+      {
+        "name": "飯星 明良",
+        "time": "24'"
+      },
+      {
+        "name": "三品 直哉",
+        "time": "65'"
+      }
+    ],
+    "away_details": {
+      "starting": [
+        {
+          "name": "上田 樹",
+          "position": "GK",
+          "number": "31",
+          "player_id": "1618637"
+        },
+        {
+          "name": "山本 義道",
+          "position": "DF",
+          "number": "2",
+          "player_id": "1611471"
+        },
+        {
+          "name": "長倉 颯",
+          "position": "DF",
+          "number": "20",
+          "player_id": "1624312"
+        },
+        {
+          "name": "庄司 朋乃也",
+          "position": "DF",
+          "number": "39",
+          "player_id": "1401517"
+        },
+        {
+          "name": "櫻井 風我",
+          "position": "DF",
+          "number": "71",
+          "player_id": "1635338"
+        },
+        {
+          "name": "土佐 陸翼",
+          "position": "MF",
+          "number": "7",
+          "player_id": "1647161"
+        },
+        {
+          "name": "四宮 悠成",
+          "position": "MF",
+          "number": "14",
+          "player_id": "1650532"
+        },
+        {
+          "name": "西谷 優希",
+          "position": "MF",
+          "number": "15",
+          "player_id": "1620724"
+        },
+        {
+          "name": "川上 竜",
+          "position": "MF",
+          "number": "40",
+          "player_id": "1609244"
+        },
+        {
+          "name": "嶋田 慎太郎",
+          "position": "MF",
+          "number": "41",
+          "player_id": "1300440"
+        },
+        {
+          "name": "杉浦 恭平",
+          "position": "FW",
+          "number": "11",
+          "player_id": "700759"
+        }
+      ],
+      "substitutes": [
+        {
+          "name": "後藤 大輝",
+          "position": "GK",
+          "number": "50",
+          "player_id": "1401475"
+        },
+        {
+          "name": "寺阪 尚悟",
+          "position": "DF",
+          "number": "19",
+          "player_id": "1631755"
+        },
+        {
+          "name": "鈴木 遼",
+          "position": "DF",
+          "number": "28",
+          "player_id": "1642077"
+        },
+        {
+          "name": "松本 大輔",
+          "position": "DF",
+          "number": "55",
+          "player_id": "1629923"
+        },
+        {
+          "name": "加藤 大樹",
+          "position": "MF",
+          "number": "17",
+          "player_id": "1600205"
+        },
+        {
+          "name": "村田 迅",
+          "position": "MF",
+          "number": "26",
+          "player_id": "1650533"
+        },
+        {
+          "name": "パトリック",
+          "position": "FW",
+          "number": "10",
+          "player_id": "1300102"
+        },
+        {
+          "name": "榊原 杏太",
+          "position": "FW",
+          "number": "23",
+          "player_id": "1635543"
+        },
+        {
+          "name": "中川 豪",
+          "position": "FW",
+          "number": "30",
+          "player_id": "1659344"
+        }
+      ],
+      "manager": "辻田 真輝",
+      "substitutions": [
+        {
+          "name": "西谷 優希",
+          "in_out": "▽",
+          "time": "88'"
+        },
+        {
+          "name": "村田 迅",
+          "in_out": "▲",
+          "time": "88'"
+        },
+        {
+          "name": "嶋田 慎太郎",
+          "in_out": "▽",
+          "time": "88'"
+        },
+        {
+          "name": "加藤 大樹",
+          "in_out": "▲",
+          "time": "88'"
+        },
+        {
+          "name": "長倉 颯",
+          "in_out": "▽",
+          "time": "81'"
+        },
+        {
+          "name": "鈴木 遼",
+          "in_out": "▲",
+          "time": "81'"
+        },
+        {
+          "name": "杉浦 恭平",
+          "in_out": "▽",
+          "time": "61'"
+        },
+        {
+          "name": "パトリック",
+          "in_out": "▲",
+          "time": "61'"
+        },
+        {
+          "name": "土佐 陸翼",
+          "in_out": "▽",
+          "time": "61'"
+        },
+        {
+          "name": "榊原 杏太",
+          "in_out": "▲",
+          "time": "61'"
+        }
+      ],
+      "cards": [
+        {
+          "name": "櫻井 風我",
+          "time": "54'",
+          "type": "警告"
+        }
+      ]
+    },
+    "away_goals": []
   }
 ]

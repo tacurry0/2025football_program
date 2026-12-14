@@ -322,5 +322,59 @@
     "time": "30'",
     "minute": 30,
     "is_own_goal": false
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": null,
+    "player_name": "オウンゴール",
+    "time": "22'",
+    "minute": 22,
+    "is_own_goal": true
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "笠井 佳祐",
+    "player_name": "笠井 佳祐",
+    "time": "25'",
+    "minute": 25,
+    "is_own_goal": false
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "若月 大和",
+    "player_name": "若月 大和",
+    "time": "42'",
+    "minute": 42,
+    "is_own_goal": false
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "笠井 佳祐",
+    "player_name": "笠井 佳祐",
+    "time": "70'",
+    "minute": 70,
+    "is_own_goal": false
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "桑山 侃士",
+    "player_name": "桑山 侃士",
+    "time": "84'",
+    "minute": 84,
+    "is_own_goal": false
+  },
+  {
+    "match_id": "2026121311",
+    "season": 2027,
+    "player_key": "加藤 徹也",
+    "player_name": "加藤 徹也",
+    "time": "90'",
+    "minute": 90,
+    "is_own_goal": false
   }
 ]
