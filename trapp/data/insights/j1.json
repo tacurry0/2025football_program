@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j1",
-  "fetchedAt": "2026-12-16T06:06:00.853143+00:00",
+  "fetchedAt": "2026-12-16T21:21:56.668373+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -2634,9 +2634,9 @@
       "section": 16,
       "home": "鹿島アントラーズ",
       "away": "FC町田ゼルビア",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/121601"
     },
     {
@@ -2648,9 +2648,9 @@
       "section": 16,
       "home": "ガンバ大阪",
       "away": "柏レイソル",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "source_url": "https://www.jleague.jp/match/j1/2026/121602"
     },
     {
