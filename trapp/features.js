@@ -16,9 +16,9 @@ const isLeague=r=>['j1','j2','j3'].includes(competitionOf(r))||/ディビジョ�
 const inScope=(r,scope)=>scope==='all'||isLeague(r);
 const seasonStart='2026-07-01';
 function standingFor(rows,team){return rows.find(r=>M.same(r.team,team));}
-const analysisUI={tab:'overview',recentTeam:'own',h2hLimit:5,historyTab:'summary',historyTeam:'own',historyMetric:'goals',historyRange:'all',playerLimit:5};
+const analysisUI={tab:'matchup',split:'all',recentTeam:'own',h2hLimit:5,historyTab:'summary',historyTeam:'own',historyMetric:'goals',historyRange:'all',playerLimit:5};
 let analysisContext=null,analysisIdentity='';
-const analysisTabs=[['overview','概要'],['recent','直近成績'],['history','過去対戦'],['scorers','得点者']];
+const analysisTabs=[['matchup','相性'],['overview','今季'],['recent','直近成績'],['history','過去対戦'],['scorers','得点者']];
 const shortName=name=>({アルビレックス新潟:'新潟',ロアッソ熊本:'熊本'})[name]||name;
 function resultSummary(games){const s=M.metrics(games);return s.played?`${s.W}勝 ${s.D}分 ${s.L}敗`:'—';}
 function metricValue(value){return esc(value).replace(/(勝|分|敗|%)/g,'<small>$1</small>');}
@@ -28,10 +28,66 @@ function metricTable(left,right,rows,caption){
 function analysisSideOrder(c){return c.match&&!app.isHome(c.match)?[{name:c.opponent,games:c.opp,all:c.oppAll},{name:c.name,games:c.own,all:c.ownAll}]:[{name:c.name,games:c.own,all:c.ownAll},{name:c.opponent,games:c.opp,all:c.oppAll}];}
 function analysisEmblem(name,className=''){const src=app.emblem(name);return src?`<img class="${className}" src="${esc(src)}" alt="" decoding="async">`:'<span class="ma-emblem-empty" aria-hidden="true">—</span>';}
 function analysisHero(c){
- const sides=analysisSideOrder(c),match=c.match;
- const team=(side,index)=>{const row=standingFor(c.standings,side.name);return `<div class="ma-hero-team"><span class="ma-side">${match?(index===0?'HOME':'AWAY'):index===0?'MY CLUB':'OPPONENT'}</span>${analysisEmblem(side.name,'ma-hero-emblem')}<h2>${esc(side.name)}</h2><p class="ma-standing">${row?`<span>${esc(row.league.toUpperCase())}</span> <b>${row.rank}<small>位</small></b><b>${row.points}<small>pts</small></b>`:'<span>順位未取得</span>'}</p></div>`;};
- const meta=match?`${esc(match.date.replace(/-/g,'.'))} <b>${esc(match.time||'時刻未定')}</b>`:'2026–27 <b>クラブ比較</b>';
- return `<section class="ma-hero" aria-label="${esc(c.name+'と'+c.opponent+'の比較')}"><div class="ma-hero-meta"><span>${meta}</span>${match?'<button type="button" id="fx-open-match" class="ma-detail-link">試合詳細 ↗</button>':''}</div><div class="ma-matchup">${team(sides[0],0)}<span class="ma-versus" aria-hidden="true">VS</span>${team(sides[1],1)}</div>${match?`<p class="ma-venue">${esc(match.venue||'会場未定')}</p>`:''}</section>`;
+ const match=c.match, teams=analysisSideOrder(c);
+ const team=(side,index)=>{
+  const row=standingFor(c.standings,side.name);
+  const location=match?(index===0?'HOME':'AWAY'):'';
+  return `<div class="ma-hero-team">
+    <span class="ma-side">${location}</span>${analysisEmblem(side.name,'ma-hero-emblem')}
+    <h2>${esc(side.name)}</h2>
+    <p class="ma-standing">${row?`<span>${esc(row.league.toUpperCase())}</span> <b>${row.rank}<small>位</small></b><b>${row.points}<small>pt</small></b>`:'—'}</p>
+   </div>`;
+ };
+ const league=match && ['j2','j3'].includes(match.competition_id) ? match.competition_id.toUpperCase()+' 第'+match.section+'節' : match?.competition;
+ const date=match?new Date(match.date+'T00:00:00Z'):null;
+ const kickoff=date&&Number.isFinite(+date)
+  ? `<time datetime="${esc(match.date)}">${date.getUTCMonth()+1}.${date.getUTCDate()} (${'日月火水木金土'[date.getUTCDay()]})</time><b>${esc(match.time||'未定')}</b>`
+  : '<b>VS</b>';
+ return `<section class="ma-hero" aria-label="${esc(c.name+'と'+c.opponent+'の比較')}">
+  <div class="ma-hero-meta"><span>${esc(league || 'クラブ比較')}</span>
+    ${match?'<button type="button" id="fx-open-match" class="ma-detail-link">試合詳細 〉</button>':''}
+  </div>
+  <div class="ma-matchup">${team(teams[0],0)}<div class="ma-kickoff">${kickoff}</div>${team(teams[1],1)}</div>
+  ${match?`<p class="ma-venue">${esc(match.venue||'会場未定')}</p>`:''}
+ </section>`;
+}
+function matchupPanel(c){
+ ensureHeadDetails(c);
+ const games=headGames(c,'all');
+ const groups=M.matchups(games,c.match?.venue,c.recent,c.side);
+ const active=groups.find(g=>g.id===analysisUI.split)||groups[0];
+ const {stats:s,rows}=active;
+ const clubName=esc(shortName(c.name));
+ const loading=c.headDetails?.status==='loading';
+ const label=active.id==='venue'?esc(c.match.venue):active.label;
+ const resultNames={W:'勝',D:'分',L:'敗'};
+ const differentSide=c.side==='all'?'':c.side==='home'?'・ホーム':'・アウェイ';
+ const splitRows=groups.map(g=>{
+  const n=g.stats,disabled=g.id==='venue'&&c.headDetails?.status!=='ready';
+  return `<button type="button" data-ma-split="${g.id}" aria-pressed="${active.id===g.id}" ${disabled?'disabled':''}>
+   <span>${g.label}</span><span>${disabled?'—':n.played}</span>
+   ${['W','D','L'].map(key=>`<span>${n.played?n[key]:'—'}</span>`).join('')}
+   <span>${n.played?n.gf+'–'+n.ga:'—'}</span><span>${n.winRate}</span></button>`;
+ }).join('');
+ const meetings=rows.slice(0,5).map(r=>`<li class="result-${r.outcome}">
+    <time datetime="${esc(r.date)}">${esc(r.date.slice(2).replaceAll('-','.'))}</time>
+    <b>${r.gf}–${r.ga}</b><span>${r.homeSide?'H':'A'} · ${resultNames[r.outcome]}</span>
+   </li>`).join('');
+ const empty=loading?'記録を確認中…':!c.historyAvailable&&c.headDetails?.status==='error'?'過去の対戦を取得できませんでした。':'この条件に該当する対戦記録はありません。';
+ return `<div class="ma-panel-heading ma-record-title"><h3>${clubName}の対戦成績${differentSide}</h3>
+   <span>${s.played}<small>試合</small></span></div>
+   <div class="ma-period">${label}${s.played?'　'+esc(rows.at(-1).date.slice(0,4))+'年〜'+esc(rows[0].date.slice(0,4))+'年':''}</div>
+   ${s.played?`<div class="ma-ledger">${['W','D','L'].map(k=>`<div><b>${s[k]}</b>${resultNames[k]}</div>`).join('')}</div>
+    <div aria-hidden="true" class="ma-h2h-bar">${['W','D','L'].map(k=>`<i style="width:${100*s[k]/s.played}%"></i>`).join('')}</div>
+    <div class="ma-recent-heading"><strong>直近の対戦</strong><span>新しい順 ／ 左が${clubName}の得点</span></div>
+    <ol class="ma-score-strip">${meetings}</ol>`:`<p class="ma-empty">${empty}</p>`}
+   <div class="ma-splits" role="group" aria-label="対戦成績を絞り込む">
+    <div><span>条件</span><span>試合</span><span>勝</span><span>分</span><span>敗</span><span>得–失</span><span>勝率</span></div>
+    ${splitRows}
+   </div>
+   ${headStatus(c)}
+   <p class="ma-caption">${c.match?.venue&&c.match.venue!=='未定'?'同じ会場　'+esc(c.match.venue)+'（旧称を含む）<br>':''}PK戦は引き分けとして集計</p>
+   ${s.played?`<details class="ma-disclosure ma-evidence"><summary>該当する試合を見る（${s.played}）</summary>${headMatchesPanel(c,rows)}</details>`:''}`;
 }
 function overviewPanel(c){
  const [left,right]=analysisSideOrder(c),a=M.metrics(left.games),b=M.metrics(right.games);
@@ -59,12 +115,12 @@ function ensureHeadDetails(c,force=false){
  });
  if(force||!cached||Date.now()-cached.at>=300000)headDetailCache.set(key,{at:Date.now(),promise});
  c.headDetails={status:'loading'};
- promise.then(payload=>{c.headDetails={status:'ready',payload};if(analysisContext===c&&analysisUI.tab==='history')renderAnalysisPanel();}).catch(()=>{c.headDetails={status:'error'};headDetailCache.delete(key);if(analysisContext===c&&analysisUI.tab==='history')renderAnalysisPanel();});
+ promise.then(payload=>{c.headDetails={status:'ready',payload};if(analysisContext===c&&['history','matchup'].includes(analysisUI.tab))renderAnalysisPanel();}).catch(()=>{c.headDetails={status:'error'};headDetailCache.delete(key);if(analysisContext===c&&['history','matchup'].includes(analysisUI.tab))renderAnalysisPanel();});
 }
-function headGames(c){
+function headGames(c,range=analysisUI.historyRange){
  let games=M.teamGames(M.unique([...c.h2h,...(c.headDetails?.payload?.data||[])]),c.name,c.before,c.side).filter(r=>M.same(r.opponent,c.opponent)&&inScope(r,c.scope));
- if(analysisUI.historyRange==='recent')games=games.slice(0,10);
- if(analysisUI.historyRange==='season')games=games.filter(r=>window.TrappLeague.context(r).season===window.TrappLeague.SEASON);
+ if(range==='recent')games=games.slice(0,10);
+ if(range==='season')games=games.filter(r=>window.TrappLeague.context(r).season===window.TrappLeague.SEASON);
  return games;
 }
 function headStatus(c){return c.headDetails?.status==='loading'?'<p class="ma-caption" role="status">得点者・出場記録を読み込んでいます…</p>':c.headDetails?.status==='error'?'<p class="ma-notice">詳しい対戦記録を取得できませんでした。<button type="button" class="ma-inline-retry" data-ma-head-retry>再取得</button></p>':'';}
@@ -104,7 +160,7 @@ function scorersPanel(c){
 function renderAnalysisPanel(){
  if(!analysisContext)return;
  const panel=$('#ma-analysis-panel');if(!panel)return;
- const renderers={overview:overviewPanel,recent:recentPanel,history:historyPanel,scorers:scorersPanel};
+ const renderers={matchup:matchupPanel,overview:overviewPanel,recent:recentPanel,history:historyPanel,scorers:scorersPanel};
  panel.setAttribute('aria-labelledby','ma-tab-'+analysisUI.tab);
  panel.innerHTML=renderers[analysisUI.tab](analysisContext);
  document.querySelectorAll('[data-ma-tab]').forEach(button=>{const active=button.dataset.maTab===analysisUI.tab;button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;});
@@ -112,10 +168,21 @@ function renderAnalysisPanel(){
 function bindAnalysisControls(host){
  host.onclick=event=>{
   const tab=event.target.closest('[data-ma-tab]'),team=event.target.closest('[data-ma-team]'),recent=event.target.closest('[data-ma-recent]');
+  const split=event.target.closest('[data-ma-split]');
+  if(split){
+   analysisUI.split=split.dataset.maSplit;
+   analysisUI.h2hLimit=5;
+   renderAnalysisPanel();
+   host.querySelector('[data-ma-split][aria-pressed="true"]')?.focus({preventScroll:true});
+  }
   if(tab){analysisUI.tab=tab.dataset.maTab;renderAnalysisPanel();}
   if(team){analysisUI.recentTeam=team.dataset.maTeam;renderAnalysisPanel();$('#ma-team-'+analysisUI.recentTeam)?.focus({preventScroll:true});}
   if(recent){$('#fx-analysis-recent').value=recent.dataset.maRecent;renderAnalysis();}
-  if(event.target.closest('[data-ma-more]')){analysisUI.h2hLimit+=5;renderAnalysisPanel();}
+  if(event.target.closest('[data-ma-more]')){
+   analysisUI.h2hLimit+=5;renderAnalysisPanel();
+   const evidence=host.querySelector('.ma-evidence');
+   if(evidence)evidence.open=true;
+  }
   const headTab=event.target.closest('[data-ma-head-tab]'),headTeam=event.target.closest('[data-ma-head-team]'),headMetric=event.target.closest('[data-ma-head-metric]');
   if(headTab){analysisUI.historyTab=headTab.dataset.maHeadTab;renderAnalysisPanel();$('#ma-head-tab-'+analysisUI.historyTab)?.focus({preventScroll:true});}
   if(headTeam){analysisUI.historyTeam=headTeam.dataset.maHeadTeam;analysisUI.playerLimit=5;renderAnalysisPanel();}
@@ -133,7 +200,7 @@ function bindAnalysisControls(host){
 }
 function updateAnalysisFilterSummary(){
  const scope=$('#fx-analysis-scope'),side=$('#fx-analysis-location');
- $('#ma-filter-summary').textContent=[scope.selectedOptions[0].textContent,side.value==='all'?'H / A 両方':side.value==='home'?'自クラブ HOME':'自クラブ AWAY'].join(' · ');
+ $('#ma-filter-summary').textContent=[scope.selectedOptions[0].textContent,side.value==='all'?'全会場':side.value==='home'?'ホーム':'アウェイ'].join(' · ');
 }
 function populateOpponents(current,historical,schedule,standings,next){
  const select=$('#fx-analysis-opponent'),own=M.names[club],groups=[new Map(),new Map()];
@@ -165,10 +232,10 @@ async function renderAnalysis(force=false){
   const tomorrow=new Date(new Date(today()+'T12:00:00+09:00').getTime()+86400000).toISOString().slice(0,10),before=match&&match.date<tomorrow?match.date:tomorrow;
   const selected=rows.filter(r=>inScope(r,scope)),ownAll=M.teamGames(selected,name,before),oppAll=M.teamGames(selected,opponent,before);
   const own=M.teamGames(selected,name,before,side),opp=M.teamGames(selected,opponent,before,side==='home'?'away':side==='away'?'home':'all');
-  const h2h=M.teamGames(M.unique([...historical,...allRows]),name,before).filter(r=>M.same(r.opponent,opponent)&&inScope(r,scope));
+  const h2h=M.teamGames(M.unique([...allRows,...historical]),name,before).filter(r=>M.same(r.opponent,opponent)&&inScope(r,scope));
   const dates=payloads.map(p=>p?.fetchedAt).filter(Boolean).sort(),currentDetails=(Array.isArray(details)?details:details?.data||[]).map(window.TrappVisionData.normalize).filter(r=>r.detail_complete!==false&&r.date>=seasonStart);
-  const identity=club+'|'+M.norm(opponent);
-  if(analysisIdentity!==identity){analysisUI.h2hLimit=5;analysisUI.recentTeam='own';analysisUI.historyTeam='own';analysisUI.playerLimit=5;analysisIdentity=identity;}
+  const identity=[club,M.norm(opponent),scope,side].join('|');
+  if(analysisIdentity!==identity){analysisUI.split='all';analysisUI.h2hLimit=5;analysisUI.recentTeam='own';analysisUI.historyTeam='own';analysisUI.playerLimit=5;analysisIdentity=identity;}
   analysisContext={club,name,opponent,match,standings,own,opp,ownAll,oppAll,h2h,scope,side,recent,before,currentDetails,historyAvailable:Boolean(history)};
   $('#match-analysis-view').dataset.club=club;
   updateAnalysisFilterSummary();
@@ -203,7 +270,7 @@ async function openMap(){readVisits();try{stadiums=await json('./data/stadiums.j
 async function compress(file){if(file.size>20*1024*1024)throw Error('20MB以下の写真を選んでください。');if(!file.type.startsWith('image/'))throw Error('画像ファイルを選んでください。');const bitmap=await createImageBitmap(file),ratio=Math.min(1,1000/Math.max(bitmap.width,bitmap.height)),canvas=document.createElement('canvas');canvas.width=Math.round(bitmap.width*ratio);canvas.height=Math.round(bitmap.height*ratio);canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close();let quality=.78,result;do{result=canvas.toDataURL('image/jpeg',quality);quality-=.12;}while(result.length>380000&&quality>.15);if(result.length>400000)throw Error('写真が大きいため、別の写真を選んでください。');return result;}
 function bind(api){app=api;
  document.addEventListener('click',e=>{const b=e.target.closest('[data-feature]');if(b){e.preventDefault();e.stopPropagation();club=b.dataset.club||club;show(b.dataset.feature);}});
- $('#fx-analysis-club').onchange=e=>{club=e.target.value;$('#match-analysis-view').dataset.club=club;analysisUI.tab='overview';renderAnalysis();};
+ $('#fx-analysis-club').onchange=e=>{club=e.target.value;$('#match-analysis-view').dataset.club=club;analysisUI.tab='matchup';renderAnalysis();};
  $('#ma-analysis-back').onclick=()=>app.navigate('dashboard');
  $('#fx-analysis-opponent').onchange=e=>{selectedOpponents[club]=e.target.value;renderAnalysis();};
  for(const id of ['scope','location','recent'])$('#fx-analysis-'+id).onchange=()=>renderAnalysis();
@@ -218,5 +285,5 @@ function bind(api){app=api;
  $('#visit-plans').onclick=e=>{const b=e.target.closest('[data-plan-key]');if(!b)return;const m=app.schedule().find(m=>window.TrappLeague.storageId(m)===b.dataset.planKey);if(m.date>today())app.openMatch(m);else editVisit({},m);};
  window.addEventListener('storage',e=>{if(e.key===VISITS&&document.body.dataset.mode==='stadium-map'){readVisits();renderVisits();}});
 }
-window.TrappFeatures={bind,openForClub(value){club=value;selectedOpponents[club]='';analysisUI.tab='overview';show("match-analysis");},open(mode){if(mode==='match-analysis'){$('#fx-analysis-club').value=club;$('#match-analysis-view').dataset.club=club;renderAnalysis();}if(mode==='stadium-map')openMap();},validateVisits(raw){try{const v=JSON.parse(raw);return Array.isArray(v)&&v.every(M.validVisit)&&new Set(v.map(x=>x.id)).size===v.length;}catch(_){return false;}}};
+window.TrappFeatures={bind,openForClub(value){club=value;selectedOpponents[club]='';analysisUI.tab='matchup';show("match-analysis");},open(mode){if(mode==='match-analysis'){$('#fx-analysis-club').value=club;$('#match-analysis-view').dataset.club=club;renderAnalysis();}if(mode==='stadium-map')openMap();},validateVisits(raw){try{const v=JSON.parse(raw);return Array.isArray(v)&&v.every(M.validVisit)&&new Set(v.map(x=>x.id)).size===v.length;}catch(_){return false;}}};
 })();

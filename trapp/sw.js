@@ -1,5 +1,5 @@
 
-const cacheName = 'football-app-v129-calendar-away';
+const cacheName = 'football-app-v130-match-calendar';
 const assetsToCache = [
   "./",
   "./index.html",
@@ -32,6 +32,7 @@ const assetsToCache = [
   "./features.js",
   "./analysis-data.js",
   "./pwa.js",
+  "./schedule/holidays.js",
   "./schedule/schedule.js",
   "./data/schedule/2026_2027.json",
   "./manifest.json",

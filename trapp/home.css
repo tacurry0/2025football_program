@@ -144,7 +144,6 @@ body[data-mode="dashboard"] .poster-weather {
   background: #00132280; color: #edf4fc;
 }
 body[data-mode="dashboard"] .poster-weather:has(.val-weather:empty) { display: none; }
-body[data-mode="dashboard"] .poster-weather-unavailable { font: 500 10px/1.5 "Noto Sans JP",sans-serif; color: #d4e1ef; }
 body[data-mode="dashboard"] .poster-weather > div,
 body[data-mode="dashboard"] .poster-weather .val-weather {
   display: flex !important; flex-direction: row !important; align-items: center !important; gap: 7px !important;

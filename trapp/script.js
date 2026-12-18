@@ -9781,10 +9781,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     if ((mode === "feed" || mode === "calendar") && !scheduleNavigationReady) {
       ensureScheduleNavigation().catch(console.error);
     }
-    if (mode === "calendar" && scheduleNavigationReady) {
-      renderCalendar();
-      updateYearTabState();
-      rebuildMonthTabs();
+    if ((mode === "calendar" || mode === "feed") && scheduleNavigationReady) {
+      const ym = visibleSections[currentIndex]?.dataset.ym || getCurrentMonthKey();
+      if (mode === "feed" && renderedFeedYear !== selectedYear) renderFeed(selectedYear);
+      rebuildVisibleSections();
+      const index = monthIndex(ym);
+      if (index >= 0) scrollToIndex(index, "auto");
+      else if (activeMonthTitle) activeMonthTitle.textContent = String(selectedYear);
     }
     if (mode === "standings") loadStandings();
     if (mode === "dashboard") renderDashboard();
@@ -9800,14 +9803,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       refreshPlayerAnalysisData();
     }
     if (mode === "vision") ensureVisionFrame();
-    if (mode === "feed" && scheduleNavigationReady) {
-      if (renderedFeedYear !== selectedYear) renderFeed(selectedYear);
-      requestAnimationFrame(() => {
-        scrollToIndex(currentIndex, "auto");
-        updateYearTabState();
-        rebuildMonthTabs();
-      });
-    }
     updateScheduleViewSwitchState();
     sideMenu.classList.remove("active");
     sideMenuBackdrop.classList.remove("active");
@@ -9839,7 +9834,19 @@ document.addEventListener("DOMContentLoaded", async () => {
   // --- Navigation & Sync ---
 
   function rebuildVisibleSections() {
-    visibleSections = allSections.filter(s => s.style.display !== "none");
+    // The calendar has a page for every month, even with no fixtures or an empty filter.
+    visibleSections = currentMode === "calendar"
+      ? getMonthItemsForYear(selectedYear).map(({ ym }) => ({
+          dataset: { ym, year: String(selectedYear), ym_title: ym.replace("-", " / ") }
+        }))
+      : allSections;
+  }
+
+  function monthIndex(ym) {
+    const year = String(ym).slice(0, 4);
+    const next = visibleSections.findIndex(s => s.dataset.year === year && s.dataset.ym >= ym);
+    if (next >= 0) return next;
+    return visibleSections.map(s => s.dataset.year).lastIndexOf(year);
   }
 
   function scrollActiveNavItem(container, selector) {
@@ -9888,6 +9895,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   function getMonthItemsForYear(year) {
+    if (currentMode === "calendar") {
+      return Array.from({ length: 12 }, (_, i) => ({
+        ym: year + "-" + String(i + 1).padStart(2, "0"), month: i + 1
+      }));
+    }
     const monthMap = new Map();
     scheduleData.forEach(m => {
       if (!m || !m.date) return;
@@ -9905,6 +9917,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (!navMonthTabs) return;
     navMonthTabs.innerHTML = "";
     visibleSections.forEach((sec, idx) => {
+      if (Number(sec.dataset.year) !== selectedYear) return;
       const ym = sec.dataset.ym || "";
       const month = Number(ym.split("-")[1]);
       const btn = document.createElement("button");
@@ -9945,8 +9958,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   async function goToCurrentMonthAll() {
     const n = new Date();
     await applyYearFilter(n.getFullYear(), true);
-    const idx = visibleSections.findIndex(s => s.dataset.ym === getCurrentMonthKey());
-    scrollToIndex(idx !== -1 ? idx : 0);
+    const idx = monthIndex(getCurrentMonthKey());
+    if (idx >= 0) scrollToIndex(idx, "auto");
   }
 
   async function shiftYear(delta) {
@@ -9962,13 +9975,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (nextIndex !== index) await applyYearFilter(years[nextIndex]);
   }
 
+  let yearRequest = 0;
   async function applyYearFilter(year, skipScroll = false) {
+    const request = ++yearRequest;
     const normalizedYear = year === null || year === undefined || year === "" ? null : Number(year);
     selectedYear = Number.isFinite(normalizedYear) && normalizedYear > 0 ? normalizedYear : null;
     const shouldLoadHistory = selectedYear && selectedYear <= HISTORY_END_YEAR;
     const shouldForceRender = shouldLoadHistory && !loadedHistoryYears.has(selectedYear);
 
-    if (shouldLoadHistory) {
+    if (shouldForceRender) {
       feedSlider.innerHTML = `<div class="month-section" style="display:flex;align-items:center;justify-content:center;color:#888;font-weight:800;">${year} 読み込み中...</div>`;
       try {
         await ensureHistoryYearLoaded(selectedYear);
@@ -9976,34 +9991,47 @@ document.addEventListener("DOMContentLoaded", async () => {
         console.error(`history ${selectedYear} load failed`, error);
       }
     }
+    if (request !== yearRequest) return;
     if (renderedFeedYear !== selectedYear || shouldForceRender || !feedSlider.querySelector(".month-section[data-ym]")) {
       renderFeed(selectedYear);
     }
 
     updateYearTabState();
 
-    allSections.forEach(sec => { sec.style.display = "flex"; });
     rebuildVisibleSections();
-    if (!skipScroll) {
-      currentIndex = 0;
-      scrollToIndex(0);
+    const first = visibleSections.findIndex(s => Number(s.dataset.year) === selectedYear);
+    if (first >= 0) {
+      currentIndex = first;
+      if (!skipScroll) scrollToIndex(first, "auto");
+      else rebuildMonthTabs();
     } else {
+      currentIndex = 0;
+      if (activeMonthTitle) activeMonthTitle.textContent = String(selectedYear);
       rebuildMonthTabs();
     }
-    if (currentMode === "calendar") renderCalendar();
     if (currentMode === "dashboard") renderDashboard();
     updateNGateAnnouncement();
   }
 
+  function syncMonthYear(section) {
+    const year = Number(section.dataset.year);
+    if (year !== selectedYear) {
+      selectedYear = year;
+      renderedFeedYear = year;
+      updateYearTabState();
+    }
+  }
+
   function scrollToIndex(idx, behavior = "smooth") {
     if (!visibleSections[idx]) return;
+    syncMonthYear(visibleSections[idx]);
     currentIndex = idx;
     if (activeMonthTitle) {
       activeMonthTitle.textContent = visibleSections[idx].dataset.ym_title || "";
     }
     rebuildMonthTabs();
     if (currentMode === "feed") {
-      const offset = visibleSections[idx].offsetLeft;
+      const offset = visibleSections[idx].offsetLeft - visibleSections[0].offsetLeft;
       ultraFeed.scrollTo({ left: offset, behavior });
     } else {
       renderCalendar();
@@ -10011,16 +10039,16 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   function updateActiveUI() {
-    if (currentMode !== "feed") return;
+    if (currentMode !== "feed" || !visibleSections[0]?.isConnected) return;
     const scrollLeft = ultraFeed.scrollLeft, width = ultraFeed.clientWidth || window.innerWidth;
     const newIdx = Math.round(scrollLeft / width);
     if (newIdx !== currentIndex && visibleSections[newIdx]) {
       currentIndex = newIdx;
+      syncMonthYear(visibleSections[newIdx]);
       if (activeMonthTitle) {
         activeMonthTitle.textContent = visibleSections[newIdx].dataset.ym_title || "";
       }
       rebuildMonthTabs();
-      if (currentMode === "calendar") renderCalendar();
     }
   }
 
@@ -10316,7 +10344,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
     const panel = document.getElementById('calendar-selected');
     const date = parseDate(dateStr);
-    panel.innerHTML = `<header class="calendar-selected-header"><h2>${date.getMonth()+1}月${date.getDate()}日（${['日','月','火','水','木','金','土'][date.getDay()]}）</h2><button type="button" class="calendar-add-plan" aria-label="この日の予定を確認・追加"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></header><div class="calendar-selected-matches"></div>`;
+    const holiday = window.TrappHolidays?.[dateStr];
+    panel.innerHTML = `<header class="calendar-selected-header"><h2>${date.getMonth()+1}月${date.getDate()}日（${['日','月','火','水','木','金','土'][date.getDay()]}）${holiday ? `<span class="calendar-holiday-name">${escapeHtml(holiday)}</span>` : ""}</h2><button type="button" class="calendar-add-plan" aria-label="この日の予定を確認・追加"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></header><div class="calendar-selected-matches"></div>`;
     const list = panel.querySelector('.calendar-selected-matches');
     matches.forEach(match => list.appendChild(createScheduleCard(match)));
     if (!matches.length) list.innerHTML = '<p class="calendar-no-match">試合はありません</p>';
@@ -10382,8 +10411,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       cell.onkeydown = event => {
         if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); cell.click(); }
       };
+      const holiday = window.TrappHolidays?.[dateStr];
       cell.dataset.matchCount = String(dayMatches.length);
-      cell.setAttribute("aria-label", `${month}月${d}日${dayMatches.length ? `、${dayMatches.length}試合` : ""}${personalPlans.length ? `、予定${personalPlans.length}件` : ""}。長押しで予定を確認・追加`);
+      cell.setAttribute("aria-label", `${month}月${d}日${holiday ? "、" + holiday : ""}${dayMatches.length ? `、${dayMatches.length}試合` : ""}${personalPlans.length ? `、予定${personalPlans.length}件` : ""}。長押しで予定を確認・追加`);
 
       if (personalPlans.length) cell.classList.add("has-personal-plan");
 
@@ -10398,6 +10428,14 @@ document.addEventListener("DOMContentLoaded", async () => {
       const num = document.createElement("span");
       num.className = "cal-date-num"; num.textContent = d;
       cell.appendChild(num);
+      if (holiday) {
+        cell.classList.add("holiday");
+        cell.title = holiday;
+        const label = document.createElement("span");
+        label.className = "cal-holiday";
+        label.textContent = holiday;
+        cell.appendChild(label);
+      }
 
       const matchContainer = document.createElement("div");
       matchContainer.className = "cal-match-container";
@@ -10439,15 +10477,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     renderCalendarSelection(selectedCalendarDate, matchesInMonth.filter(m => m.date === selectedCalendarDate));
 
     // --- Added Swipe Support for Calendar ---
-    let touchStartX = 0;
-    calendarBody.ontouchstart = (e) => { touchStartX = e.changedTouches[0].screenX; };
-    calendarBody.ontouchend = (e) => {
-      const touchEndX = e.changedTouches[0].screenX;
-      const diff = touchStartX - touchEndX;
-      if (Math.abs(diff) > 50) {
-        if (diff > 0 && currentIndex < visibleSections.length - 1) scrollToIndex(currentIndex + 1);
-        else if (diff < 0 && currentIndex > 0) scrollToIndex(currentIndex - 1);
-      }
+    let start;
+    calendarBody.ontouchstart = e => { start = e.touches.length === 1 ? e.touches[0] : null; };
+    calendarBody.ontouchcancel = () => { start = null; };
+    calendarBody.ontouchend = e => {
+      if (!start) return;
+      const end = e.changedTouches[0];
+      const dx = start.clientX - end.clientX, dy = start.clientY - end.clientY;
+      start = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) void shiftScheduleMonth(Math.sign(dx));
     };
   }
 
@@ -12805,8 +12843,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       if (!box) return;
       const { venue, date } = box.dataset;
       const days = (new Date(date) - new Date()) / 86400000;
-      if (days < -4 || days > 14) {
-        box.innerHTML = '<span class="poster-weather-unavailable">取得期間外</span>';
+      if (!Number.isFinite(days) || days < -4 || days > 14) {
+        box.remove();
         return;
       }
       const key = `trapp_home_weather_svg_${venue}_${date}`;
@@ -13209,13 +13247,21 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   function renderFeed(year = selectedYear) {
+    const retainedMonth = visibleSections[currentIndex]?.dataset.ym;
     renderedFeedYear = year;
     feedSlider.innerHTML = "";
     scheduleData.sort((a, b) => parseDate(a.date) - parseDate(b.date));
     const ymMap = {};
-    const yearMatches = year === null ? scheduleData : scheduleData.filter(m => parseDate(m.date).getFullYear() === Number(year));
+    // Keep both halves of the same season in the native horizontal snap strip.
+    const seasonYears = window.TrappLeague.SEASON.split("_").map(Number);
+    const includeSeason = seasonYears.includes(year);
+    const yearMatches = scheduleData.filter(m => {
+      const y = parseDate(m.date).getFullYear();
+      return year === null || y === year || (includeSeason && seasonYears.includes(y));
+    });
     rebuildScheduleCompetitionFilterOptions(yearMatches);
-    const sourceMatches = filterScheduleMatchesByCompetition(yearMatches);
+    const filtered = filterScheduleMatchesByCompetition(yearMatches);
+    const sourceMatches = filtered.some(m => parseDate(m.date).getFullYear() === year) ? filtered : [];
 
     sourceMatches.forEach(m => {
       const d = parseDate(m.date), key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
@@ -13230,11 +13276,14 @@ document.addEventListener("DOMContentLoaded", async () => {
       feedSlider.appendChild(section);
     });
     if (!Object.keys(ymMap).length) feedSlider.innerHTML = '<p class="schedule-empty schedule-feed-empty">条件に合う試合はありません</p>';
-    allSections = Array.from(document.querySelectorAll(".month-section"));
+    allSections = Array.from(feedSlider.querySelectorAll(".month-section[data-ym]"));
     rebuildYearTabs();
     rebuildVisibleSections();
+    const targetMonth = retainedMonth?.startsWith(year + "-") ? retainedMonth : year + "-01";
+    currentIndex = Math.max(0, monthIndex(targetMonth));
     updateClubVisibility();
-    rebuildMonthTabs();
+    if (currentMode === "feed" && visibleSections.length) scrollToIndex(currentIndex, "auto");
+    else rebuildMonthTabs();
   }
 
   // --- Initializing App ---
@@ -13298,8 +13347,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       });
 
       await applyYearFilter(selectedYear || initialYear, true);
-      const index = visibleSections.findIndex(section => section.dataset.ym === tKey);
-      scrollToIndex(index !== -1 ? index : 0, "auto");
+      const index = monthIndex(tKey);
+      if (index >= 0) scrollToIndex(index, "auto");
       scheduleNavigationReady = true;
     })().finally(() => { scheduleNavigationPromise = null; });
     return scheduleNavigationPromise;
@@ -13315,14 +13364,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   // Navigation
   if (prevYearBtn) prevYearBtn.onclick = () => shiftYear(-1);
   if (nextYearBtn) nextYearBtn.onclick = () => shiftYear(1);
-  prevBtn.onclick = () => { if (currentIndex > 0) scrollToIndex(currentIndex - 1); };
-  nextBtn.onclick = () => { if (currentIndex < visibleSections.length - 1) scrollToIndex(currentIndex + 1); };
-  goTodayBtn.onclick = async () => {
-    const n = new Date(), y = n.getFullYear(), k = `${y}-${String(n.getMonth() + 1).padStart(2, "0")}`;
-    await applyYearFilter(y, true);
-    const i = visibleSections.findIndex(s => s.dataset.ym === k);
-    if (i !== -1) scrollToIndex(i);
-  };
+  prevBtn.onclick = () => void shiftScheduleMonth(-1);
+  nextBtn.onclick = () => void shiftScheduleMonth(1);
+  goTodayBtn.onclick = () => void goToCurrentMonthAll();
 
   async function shiftScheduleMonth(delta) {
     const next = currentIndex + delta;
@@ -13332,7 +13376,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const target = years[years.indexOf(year) + delta];
     if (!target) return;
     await applyYearFilter(target, true);
-    scrollToIndex(delta < 0 ? visibleSections.length - 1 : 0);
+    if (selectedYear !== target) return;
+    scrollToIndex(monthIndex(target + (delta < 0 ? "-12" : "-01")), "auto");
   }
   document.getElementById('schedule-prev-month').onclick = () => void shiftScheduleMonth(-1);
   document.getElementById('schedule-next-month').onclick = () => void shiftScheduleMonth(1);
@@ -13411,7 +13456,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           closeYmPicker();
           await applyYearFilter(yearNumber, true);
           const idx = visibleSections.findIndex(sec => sec.dataset.ym === item.ym);
-          if (idx !== -1) scrollToIndex(idx);
+          if (idx !== -1) scrollToIndex(idx, "auto");
         };
         pickerMonthGrid.appendChild(btn);
       });
@@ -13422,77 +13467,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     ymPickerOverlay.classList.add("active");
     ymPickerBackdrop.classList.add("active");
     addAppHistoryEntry("ym-picker", () => openYmPicker({ history: false }), options);
-    return;
 
-    const yearMap = {};
-    allSections.forEach(sec => {
-      const y = sec.dataset.year;
-      if (!yearMap[y]) yearMap[y] = [];
-      yearMap[y].push({ ym: sec.dataset.ym, m: sec.dataset.ym.split("-")[1] });
-    });
-
-    const years = Object.keys(yearMap).sort((a, b) => Number(a) - Number(b));
-    if (!years.length) return;
-
-    const activeSec = visibleSections[currentIndex] || allSections[currentIndex] || allSections[0];
-    let pickerYear = activeSec?.dataset.year || String(selectedYear || years[years.length - 1]);
-    if (!yearMap[pickerYear]) pickerYear = years[years.length - 1];
-
-    ymPickerList.innerHTML = `
-      <div class="ym-picker-columns">
-        <div class="ym-picker-years" aria-label="年"></div>
-        <div class="ym-picker-month-panel">
-          <div class="ym-picker-year-label"></div>
-          <div class="ym-picker-months"></div>
-        </div>
-      </div>
-    `;
-
-    const yearCol = ymPickerList.querySelector(".ym-picker-years");
-    const yearLabel = ymPickerList.querySelector(".ym-picker-year-label");
-    const monthGrid = ymPickerList.querySelector(".ym-picker-months");
-
-    const renderYears = () => {
-      yearCol.innerHTML = "";
-      years.forEach(y => {
-        const btn = document.createElement("button");
-        btn.className = "ym-picker-year-btn";
-        btn.textContent = y;
-        btn.classList.toggle("active", y === pickerYear);
-        btn.onclick = () => {
-          pickerYear = y;
-          renderYears();
-          renderMonths();
-        };
-        yearCol.appendChild(btn);
-      });
-    };
-
-    const renderMonths = () => {
-      yearLabel.textContent = `${pickerYear}年`;
-      monthGrid.innerHTML = "";
-      yearMap[pickerYear]
-        .sort((a, b) => Number(a.m) - Number(b.m))
-        .forEach(item => {
-        const btn = document.createElement("button"); btn.className = "ym-picker-btn";
-        btn.textContent = Number(item.m) + "月";
-        if (visibleSections[currentIndex] && visibleSections[currentIndex].dataset.ym === item.ym) {
-          btn.classList.add("current");
-        }
-        btn.onclick = () => {
-          closeYmPicker();
-          applyYearFilter(Number(pickerYear), true);
-          const idx = visibleSections.findIndex(s => s.dataset.ym === item.ym);
-          if (idx !== -1) scrollToIndex(idx);
-        };
-        monthGrid.appendChild(btn);
-      });
-    };
-
-    renderYears();
-    renderMonths();
-    ymPickerOverlay.classList.add("active");
-    ymPickerBackdrop.classList.add("active");
   }
   function closeYmPicker(options = {}) {
     const closeDirect = () => {

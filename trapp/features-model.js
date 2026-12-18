@@ -49,7 +49,36 @@ function headTiming(games,team){
  for(const r of games){const side=same(r.home,team)?'home':'away';total+=Number(r[side+'_score'])||0;for(const g of headGoals(r,team)){const minute=headMinute(g.minute||g.time);if(!minute)continue;const index=minute.base>90?6:Math.max(0,Math.ceil(minute.base/15)-1);bins[index]++;known++;}}
  return {bins,known,total,labels:['1–15','16–30','31–45+','46–60','61–75','76–90+','延長']};
 }
+// Only merge known naming-rights changes. A club can use several grounds.
+const stadiumNames = [
+ ['駅前不動産スタジアム','ベストアメニティスタジアム','鳥栖スタジアム','駅スタ','ベアスタ','鳥栖ス'],
+ ['デンカビッグスワンスタジアム','東北電力ビッグスワンスタジアム','新潟スタジアム','デンカS','東北電ス'],
+ ['えがお健康スタジアム','うまかな・よかなスタジアム','熊本県民総合運動公園陸上競技場','KKWING','えがおS','うまスタ'],
+ ['サンプロ アルウィン','松本平広域公園総合球技場','松本平広域公園総合球技場アルウィン','アルウィン','サンアル'],
+ ['沖縄県総合運動公園陸上競技場','タピック県総ひやごんスタジアム','沖縄県陸','タピスタ'],
+ ['ユアテックスタジアム仙台','仙台スタジアム','ユアスタ'],
+ ['NDソフトスタジアム山形','山形県総合運動公園陸上競技場','NDスタ'],
+ ['富山県総合運動公園陸上競技場','富山県総合運動公園陸上競技場（富山）','富山'],
+ ['ミクニワールドスタジアム北九州','ミクスタ'],
+ ['Axisバードスタジアム','とりぎんバードスタジアム','鳥取市営サッカー場','Axis','とりスタ']
+];
+const stadiumKey = name => norm(name).toLowerCase();
+const grounds = new Map(stadiumNames.flatMap(group => group.map(name => [stadiumKey(name), stadiumKey(group[0])])));
+function ground(name) {
+ const key = stadiumKey(name);
+ return !key || /未定|^tbd$/.test(key) ? '' : grounds.get(key) || key;
+}
+function matchups(games, venue, recent, side) {
+ const target = ground(venue);
+ const groups = [['all','全対戦',games],['recent','直近'+recent+'試合',games.slice(0,recent)]];
+ if (side === 'all') {
+  groups.push(['home','ホーム',games.filter(r=>r.homeSide)],['away','アウェイ',games.filter(r=>!r.homeSide)]);
+ }
+ if (target) groups.push(['venue','同じ会場',games.filter(r=>ground(r.venue)===target)]);
+ groups.push(['close','1点差',games.filter(r=>Math.abs(r.gf-r.ga)===1)]);
+ return groups.map(([id,label,rows])=>({id,label,rows,stats:metrics(rows)}));
+}
 function nextMatch(schedule,results,club,today){return schedule.filter(m=>m.club===club&&m.date>=today&&!results.some(r=>completed(r)&&(m.match_id&&String(r.match_id)===String(m.match_id)||r.date===m.date&&(same(r.home,names[club])&&same(r.away,m.opponent)||same(r.away,names[club])&&same(r.home,m.opponent))))).sort((a,b)=>(a.date+' '+(a.time||'')).localeCompare(b.date+' '+(b.time||'')))[0]||null;}
 function validVisit(v){return !!v&&Number.isFinite(Date.parse(v.date))&&new Date(v.date).toISOString().slice(0,10)===v.date&&typeof v.id==='string'&&typeof v.venue==='string'&&v.venue.trim().length>0&&v.venue.length<=200&&/^\d{4}-\d{2}-\d{2}$/.test(v.date)&&['niigata','kumamoto','other'].includes(v.club)&&typeof v.note==='string'&&v.note.length<=3000&&typeof v.seat==='string'&&v.seat.length<=100&&(!v.photo||/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(v.photo)&&v.photo.length<=400000)&&(v.lat===null&&v.lng===null||Number.isFinite(v.lat)&&Math.abs(v.lat)<=90&&Number.isFinite(v.lng)&&Math.abs(v.lng)<=180);}
-return {names,norm,same,completed,unique,teamGames,stats,metrics,headSummary,headPlayers,headTiming,nextMatch,validVisit};
+return {names,norm,same,completed,unique,teamGames,stats,metrics,headSummary,headPlayers,headTiming,matchups,nextMatch,validVisit};
 });

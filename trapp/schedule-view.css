@@ -173,3 +173,16 @@ body:is([data-mode="feed"],[data-mode="calendar"]) .card.schedule-ticket .match-
 body:is([data-mode="feed"],[data-mode="calendar"]) .dash-quick-links { background: #fff !important; }
 
 .schedule-feed-empty { width: 100vw; flex-shrink: 0; box-sizing: border-box; padding-top: calc(var(--schedule-header-height,134px) + 30px); }
+
+/* Keep both kickoff rows visible on national holidays. */
+body[data-mode="calendar"] #calendar-body { grid-template-columns: repeat(7, minmax(0,1fr)); }
+body[data-mode="calendar"] #calendar-body .cal-cell.holiday:not(.selected) { background:#fff6f5; }
+body[data-mode="calendar"] .holiday .cal-date-num,
+.calendar-holiday-name, body[data-mode="calendar"] .cal-holiday { color:#b21930; }
+body[data-mode="calendar"] .cal-holiday {
+  width:100%; flex-shrink:0; font:700 clamp(9px,2.25vw,11px)/1.22 var(--schedule-jp);
+  text-align:center; overflow-wrap:anywhere; text-wrap:balance;
+}
+.calendar-holiday-name { margin-inline-start:6px; font-size:13px; }
+body[data-mode="feed"] #feed-slider { flex:0 0 100%; min-width:0; position:relative; }
+body[data-mode="feed"] #feed-slider .month-section { flex:0 0 100%; min-width:0; max-width:100%; }
