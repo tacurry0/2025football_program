@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": "2026_2027",
   "revision": "e1a2e665fac7dd56",
-  "checkedAt": "2026-12-23T01:42:46.915167+00:00",
+  "checkedAt": "2026-12-23T19:16:10.767795+00:00",
   "files": {
     "generated/kumamoto/2026_2027/appearances.json": "9b70c35d926403725a3bf058fba48cce28ab364fdead7a3637d2f28dc156d107",
     "generated/kumamoto/2026_2027/cards.json": "2630552bf742481e08ecfb3da780fd131b063848e17357774ec3261ab71e4e03",
@@ -18,15 +18,15 @@
     "generated/niigata/2026_2027/player_analysis.json": "d6f3f52844ffe648db76c8be9dfb13e3a5e1b3fa47f0afc2c423a3ba3bdb1762",
     "generated/niigata/2026_2027/players.json": "25dac49468bb43b1923fe80ad103435cb12662f434878a466ad8c06adb113151",
     "generated/niigata/all_years_player_analysis.json": "608189e3b13a0e91d29a442a128673063a353545c604a3efdb2920c808579231",
-    "history/kumamoto/2026_2027.json": "ffb805b2c83efcf9c499e0ac66b1b77b202d142290ef61de88056dc70a2a2d3e",
-    "history/niigata/2026_2027.json": "ef402e4bf7dcecaaaa8cdfacd2cf0821555d31b544b896c495ace36df7bdf8ec"
+    "history/kumamoto/2026_2027.json": "dc5a50a83de59061ebb0f980eada6b42431c6f2d1260e97173166eebeab643ae",
+    "history/niigata/2026_2027.json": "be0a06b70211007c24afdfe39cc8ff23347fc41a63ae7955ee751e33d64bdb86"
   },
   "clubs": {
     "niigata": {
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-23",
+      "through": "2026-12-24",
       "last_match_date": "2026-12-13",
       "matches": 25,
       "players": 33,
@@ -63,7 +63,7 @@
       "season": "2026_2027",
       "label": "2026/27",
       "analysis_year": 2027,
-      "through": "2026-12-23",
+      "through": "2026-12-24",
       "last_match_date": "2026-12-13",
       "matches": 25,
       "players": 33,
