@@ -137,20 +137,20 @@
   {
     "match_id": "2026103132",
     "season": 2027,
-    "player_key": "薬師田 澪",
-    "player_name": "薬師田 澪",
-    "type": "警告",
-    "time": "90'+4",
-    "minute": 94
-  },
-  {
-    "match_id": "2026103132",
-    "season": 2027,
     "player_key": "大西 遼太郎",
     "player_name": "大西 遼太郎",
     "type": "警告",
     "time": "79'",
     "minute": 79
+  },
+  {
+    "match_id": "2026103132",
+    "season": 2027,
+    "player_key": "薬師田 澪",
+    "player_name": "薬師田 澪",
+    "type": "警告",
+    "time": "90'+4",
+    "minute": 94
   },
   {
     "match_id": "2026110810",
