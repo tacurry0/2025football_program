@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "leaguecup",
-  "fetchedAt": "2026-12-25T01:44:01.089370+00:00",
+  "fetchedAt": "2026-12-25T18:57:47.621322+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 90,
       "source_url": "https://www.jleague.jp/match/leaguecup/2026/092902",
       "j_official_url": "https://www.jleague.jp/match/leaguecup/2026/092902",
-      "detail_fetched_at": "2026-12-25T01:44:01.089370+00:00",
+      "detail_fetched_at": "2026-12-25T18:57:47.621322+00:00",
       "home_starting_members": [
         {
           "name": "高麗 稜太",
@@ -156,18 +156,18 @@
       "home_substitutions": [
         {
           "minute": "80",
-          "in": "力安 祥伍",
-          "out": "川上 航立"
-        },
-        {
-          "minute": "80",
           "in": "金子 翔太",
           "out": "松村 厳"
         },
         {
-          "minute": "68",
-          "in": "藤枝 康佑",
-          "out": "田口 裕也"
+          "minute": "63",
+          "in": "樋口 大輝",
+          "out": "高野 遼"
+        },
+        {
+          "minute": "80",
+          "in": "力安 祥伍",
+          "out": "川上 航立"
         },
         {
           "minute": "68",
@@ -175,9 +175,9 @@
           "out": "澤崎 凌大"
         },
         {
-          "minute": "63",
-          "in": "樋口 大輝",
-          "out": "高野 遼"
+          "minute": "68",
+          "in": "藤枝 康佑",
+          "out": "田口 裕也"
         }
       ],
       "home_cards": [

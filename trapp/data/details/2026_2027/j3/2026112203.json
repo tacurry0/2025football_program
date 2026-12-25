@@ -3,7 +3,7 @@
   "status": 200,
   "season": "2026_2027",
   "league": "j3",
-  "fetchedAt": "2026-12-25T01:44:01.089370+00:00",
+  "fetchedAt": "2026-12-25T18:57:47.621322+00:00",
   "stale": false,
   "complete": true,
   "data": [
@@ -28,7 +28,7 @@
       "humidity": 35,
       "source_url": "https://www.jleague.jp/match/j3/2026/112203",
       "j_official_url": "https://www.jleague.jp/match/j3/2026/112203",
-      "detail_fetched_at": "2026-12-25T01:44:01.089370+00:00",
+      "detail_fetched_at": "2026-12-25T18:57:47.621322+00:00",
       "home_starting_members": [
         {
           "name": "佐藤 史騎",
@@ -155,11 +155,6 @@
       ],
       "home_substitutions": [
         {
-          "minute": "83",
-          "in": "渡邉 怜歩",
-          "out": "三品 直哉"
-        },
-        {
           "minute": "67",
           "in": "石原 央羅",
           "out": "ベ ジョンミン"
@@ -168,6 +163,11 @@
           "minute": "67",
           "in": "大西 遼太郎",
           "out": "三島 頌平"
+        },
+        {
+          "minute": "83",
+          "in": "渡邉 怜歩",
+          "out": "三品 直哉"
         },
         {
           "minute": "83",
@@ -340,14 +340,14 @@
           "out": "熊澤 和希"
         },
         {
-          "minute": "78",
-          "in": "吉田 晃盛",
-          "out": "ワッド モハメッドサディキ"
-        },
-        {
           "minute": "45",
           "in": "吉長 真優",
           "out": "平原 隆暉"
+        },
+        {
+          "minute": "78",
+          "in": "吉田 晃盛",
+          "out": "ワッド モハメッドサディキ"
         }
       ],
       "away_cards": [
